@@ -77,7 +77,6 @@
 - [Chi siamo](https://studio-cima.it/chi-siamo): Team e storia, fondato da Samuele Simonini e Robert De Bernardi.
 - [Come lavoriamo](https://studio-cima.it/processo): Il metodo di Studio Cima passo dopo passo.
 - [Lavori](https://studio-cima.it/lavori): Portfolio dei progetti realizzati.
-- [Caso studio: Hinode Sushi](https://studio-cima.it/lavori/hinode-sushi): Il progetto realizzato per Hinode Sushi a Bianzone.
 - [Recensioni](https://studio-cima.it/recensioni): Testimonianze dei clienti.
 - [FAQ](https://studio-cima.it/faq): Domande frequenti su servizi, prezzi e metodo.
 - [Contatti](https://studio-cima.it/contatti): Recapiti: telefono, WhatsApp ed email.
