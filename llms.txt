@@ -77,6 +77,7 @@
 - [Chi siamo](https://studio-cima.it/chi-siamo): Team e storia, fondato da Samuele Simonini e Robert De Bernardi.
 - [Come lavoriamo](https://studio-cima.it/processo): Il metodo di Studio Cima passo dopo passo.
 - [Lavori](https://studio-cima.it/lavori): Portfolio dei progetti realizzati.
+- [Arnoga Mountain View Resort & Spa](https://studio-cima.it/lavori/arnoga): La docuserie con Lino Trabucchi e i Reel di Sensoria Spa.
 - [Recensioni](https://studio-cima.it/recensioni): Testimonianze dei clienti.
 - [FAQ](https://studio-cima.it/faq): Domande frequenti su servizi, prezzi e metodo.
 - [Contatti](https://studio-cima.it/contatti): Recapiti: telefono, WhatsApp ed email.
