@@ -38,12 +38,10 @@
  .ar-results h2{font-size:clamp(24px,6.6vw,29px)}
  .ar-results h3:not(.ar-stat){margin-bottom:12px}
 }
-.ar-origini{padding-bottom:clamp(44px,5vw,82px);scroll-margin-top:94px}
+.ar-origini{padding-bottom:10px;scroll-margin-top:94px}
 .ar-origini .ar-stat{font-weight:700;line-height:1.45;text-wrap:balance}
 .ar-origini-intro{max-width:68ch;margin:14px auto 0;color:#e3dee0;font-size:clamp(15px,1.15vw,18px);line-height:1.45;text-wrap:balance}
-.ar-watch{font-weight:650;font-size:clamp(14px,1.04vw,16px);margin:18px 0 16px}
 .ar-origini ul{max-width:95%;margin:0 auto 18px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1vw,18px);overflow:visible}
-.ar-source{color:#bfbfbf;font-size:13px;line-height:1.45;text-wrap:balance}
 @media(max-width:850px){
  .ar-origini>:is(p,h3){padding-inline:20px}
  .ar-origini ul{max-width:100%;padding:0 20px}
@@ -51,4 +49,56 @@
 @media(max-width:620px){
  .ar-origini ul{grid-template-columns:repeat(2,minmax(0,1fr))}
  .ar-origini .ar-stat{font-size:18px}
+}
+.ar-results{background:radial-gradient(ellipse 96% 820px at 0 0,#310006,transparent),linear-gradient(108deg,#160002,#030303 74%)}
+.ar-origini:before{margin-top:clamp(36px,4vw,62px)}
+.ar-origini .ar-stat{font-size:clamp(23px,2.1vw,32px);line-height:1.4;margin-top:clamp(34px,3vw,54px)}
+.ar-origini-intro{margin-bottom:26px}
+.ar-origini ul{margin-bottom:0}
+.ar-episodes,.ar-shoot{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 14px;padding:0 12px}
+.ar-episodes a{font-size:13px;font-weight:650;letter-spacing:.03em;text-align:left}
+.ar-episodes img,.ar-shoot img,.ar-voucher img{width:100%;height:100%;object-fit:cover;border-radius:10px}
+.ar-episodes img{height:auto;aspect-ratio:16/9}
+.ar-episodes span{display:block;margin-top:8px;color:#ffdc00}
+.ar-episodes a:is(:hover,:focus-visible) img,.ar-shoot button:is(:hover,:focus-visible) img,.ar-voucher a:hover img{outline:2px solid #ffdc00;outline-offset:3px}
+.ar-shoot{grid-template-columns:repeat(6,1fr);gap:10px}
+.ar-shoot button{grid-column:span 2;aspect-ratio:1.5;cursor:zoom-in}
+.ar-shoot button:first-child,.ar-shoot button:nth-child(5){grid-column:span 4;grid-row:span 2;aspect-ratio:auto}
+.ar-shoot button:nth-child(5){grid-column:3/7;grid-row:3/5}
+.ar-shoot button{position:relative}
+.ar-shoot img{position:absolute;inset:0}
+.ar-zoom{margin:auto;padding:0;border:0;background:#111;color:white;max-width:94vw;border-radius:12px}
+.ar-zoom::backdrop{background:#000e}
+.ar-zoom img{width:auto;max-height:78dvh;max-width:94vw}
+.ar-zoom button{position:absolute;right:10px;top:10px;width:44px;height:44px;border-radius:50%;background:#000c;color:white;font-size:24px}
+.ar-zoom button:nth-of-type(2){left:10px;top:45%}
+.ar-zoom button:last-child{top:45%}
+.ar-zoom p{padding:10px;font-size:14px}
+body:has(.ar-zoom[open]){overflow:hidden}
+.ar-voucher{margin:0 auto;max-width:860px}
+.ar-voucher a{position:relative}
+.ar-voucher img{aspect-ratio:1;object-position:center}
+.ar-voucher span{position:absolute;bottom:12px;left:12px;padding:8px 14px;border-radius:36px;font-size:14px;background:#000d}
+.ar-voucher ol{list-style:none;padding:0;counter-reset:step}
+.ar-voucher li{position:relative;counter-increment:step;padding-left:44px;font-size:16px;line-height:1.45;color:#e3dee0}
+.ar-voucher li+li{margin-top:18px}
+.ar-voucher li:before{content:counter(step,decimal-leading-zero);position:absolute;left:0;top:0;color:#ffdc00;font-weight:700}
+.ar-voucher b{display:block;color:white}
+#arnoga-contatto{padding-bottom:clamp(44px,5vw,82px)}
+#arnoga-contatto a{margin-top:26px}
+@media(max-width:850px){
+ .ar-episodes,.ar-shoot{padding-inline:20px}
+ .ar-episodes{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .ar-shoot{gap:6px}
+ .ar-origini .ar-stat{font-size:clamp(21px,4vw,28px)}
+}
+@media(max-width:620px){
+ .ar-shoot{grid-template-columns:repeat(2,1fr)}
+ .ar-shoot button:nth-child(n){grid-column:auto;grid-row:auto;aspect-ratio:1}
+ .ar-shoot button:first-child,.ar-shoot button:last-child{grid-column:span 2;aspect-ratio:1.65}
+ .ar-voucher img{aspect-ratio:1.45}
+}
+@media(max-width:850px){
+ .ar-origini .ar-voucher{margin-inline:20px}
+ #arnoga-contatto .btn-primary-lg{max-width:calc(100% - 40px)}
 }
