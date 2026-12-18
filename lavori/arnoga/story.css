@@ -49,9 +49,6 @@
 .ar-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px 22px; margin-top: 38px; }
 .ar-guide { align-self: center; }
 .ar-guide h3, .ar-contact h3 { font-size: clamp(32px, 3.6vw, 60px); line-height: 1.02; }
-.ar-contact { display: grid; grid-template-columns: .9fr 1.1fr; gap: 8%; margin-top: clamp(56px, 7vw, 110px); }
-.ar-contact h3 { text-wrap: balance; }
-.ar-contact p { color: #d6d6d6; font-size: clamp(18px, 1.48vw, 23px); line-height: 1.55; text-wrap: pretty; }
 .ar-guide p { margin-top: 1em; line-height: 1.35; max-width: 22ch; }
 .ar-grid a { display: block; color: white; }
 .ar-grid img { display: block; width: 100%; height: auto; border-radius: 18px; }
@@ -108,3 +105,58 @@
 .ar-end p:not(.eyebrow) {max-width:52ch;margin:0 auto 30px;font-size:18px}
 .ar-end .eyebrow {color:#d8bf93}
 @media(max-width:760px){.ar-opening{padding-top:22px}.ar-hero h1{font-size:clamp(45px,13vw,78px)}}
+
+.ar-story{--ar-gold:#ebca83}
+.ar-media{margin-bottom:clamp(48px,6vw,90px)}
+.ar-media h3{font-size:clamp(32px,3.8vw,60px);line-height:1.04;text-wrap:balance;margin-bottom:26px}
+.ar-media h3 em{color:var(--accent)}
+.ar-media .ar-grid{margin-top:0}
+.ar-week .ar-media{margin-top:clamp(56px,6vw,90px);margin-bottom:0}
+.ar-media .ar-grid img{aspect-ratio:9/15;object-fit:cover}
+.ar-library p{color:#d6d6d6;margin-bottom:26px;font-size:18px}
+.ar-voucher{padding:clamp(16px,2.4vw,36px);background:#ffffff06;border:1px solid #ffffff25;border-radius:20px;display:grid;grid-template-columns:34% 1fr;align-items:center;gap:clamp(28px,4vw,66px)}
+.ar-voucher a{display:block}
+.ar-voucher span{color:white}
+.ar-story .ar-voucher li{font-size:clamp(16px,1.3vw,20px)}
+@media(max-width:720px){.ar-voucher{grid-template-columns:1fr}.ar-voucher img{aspect-ratio:1.55}}
+.ar-episodes,.ar-shoot{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 14px;padding:0}
+.ar-episodes a{font-size:13px;font-weight:650;letter-spacing:.03em;text-align:left}
+.ar-episodes img,.ar-shoot img,.ar-voucher img{width:100%;height:100%;object-fit:cover;border-radius:10px}
+.ar-episodes img{height:auto;aspect-ratio:16/9}
+.ar-episodes span{display:block;margin-top:8px;color:var(--ar-gold)}
+.ar-episodes a:is(:hover,:focus-visible) img,.ar-shoot button:is(:hover,:focus-visible) img,.ar-voucher a:hover img{outline:2px solid var(--ar-gold);outline-offset:3px}
+.ar-shoot{grid-template-columns:repeat(6,1fr);gap:10px}
+.ar-shoot button{grid-column:span 2;aspect-ratio:1.5;cursor:zoom-in}
+.ar-shoot button:first-child,.ar-shoot button:nth-child(5){grid-column:span 4;grid-row:span 2;aspect-ratio:auto}
+.ar-shoot button:nth-child(5){grid-column:3/7;grid-row:3/5}
+.ar-shoot button{position:relative}
+.ar-shoot img{position:absolute;inset:0}
+.ar-zoom{margin:auto;padding:0;border:0;background:#111;color:white;max-width:94vw;border-radius:12px}
+.ar-zoom::backdrop{background:#000e}
+.ar-zoom img{width:auto;max-height:78dvh;max-width:94vw}
+.ar-zoom button{position:absolute;right:10px;top:10px;width:44px;height:44px;border-radius:50%;background:#000c;color:white;font-size:24px}
+.ar-zoom button:nth-of-type(2){left:10px;top:45%}
+.ar-zoom button:last-child{top:45%}
+.ar-zoom p{padding:10px;font-size:14px}
+body:has(.ar-zoom[open]){overflow:hidden}
+.ar-voucher{margin:0 auto}
+.ar-voucher a{position:relative}
+.ar-voucher img{aspect-ratio:1;object-position:center}
+.ar-voucher span{position:absolute;bottom:12px;left:12px;padding:8px 14px;border-radius:36px;font-size:14px;background:#000d}
+.ar-voucher ol{list-style:none;padding:0;counter-reset:step}
+.ar-voucher li{position:relative;counter-increment:step;padding-left:44px;font-size:16px;line-height:1.45;color:#e3dee0}
+.ar-voucher li+li{margin-top:18px}
+.ar-voucher li:before{content:counter(step,decimal-leading-zero);position:absolute;left:0;top:0;color:var(--ar-gold);font-weight:700}
+.ar-voucher b{display:block;color:white}
+@media(max-width:850px){
+ .ar-episodes,.ar-shoot{padding-inline:0}
+ .ar-episodes{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .ar-shoot{gap:6px}
+
+}
+@media(max-width:620px){
+ .ar-shoot{grid-template-columns:repeat(2,1fr)}
+ .ar-shoot button:nth-child(n){grid-column:auto;grid-row:auto;aspect-ratio:1}
+ .ar-shoot button:first-child,.ar-shoot button:last-child{grid-column:span 2;aspect-ratio:1.65}
+ .ar-voucher img{aspect-ratio:1.45}
+}
