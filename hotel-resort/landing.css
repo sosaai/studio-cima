@@ -1,0 +1,60 @@
+.hotel{font:400 18px/1.55 var(--font-sans),sans-serif;background:#141612;color:#f8f6ee}
+.hotel .frame{width:min(88%,1180px);margin:auto}
+.hotel h1,.hotel h2{font:300 clamp(44px,4.8vw,74px)/1.02 var(--font-serif),Georgia,serif;letter-spacing:-.045em;text-wrap:balance}
+.hotel h1{font-size:clamp(60px,6.65vw,105px);max-width:15ch}
+.hotel h1 em,.hotel h2 em{display:block;color:#ebd2a1}
+.lead{isolation:isolate;position:relative;background:#141612}
+.hero-photo,.lead:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 46%;z-index:-2}
+.lead:after{content:'';z-index:-1;background:linear-gradient(90deg,#090d09de,#090c0966 50%,transparent 86%),linear-gradient(0deg,#090a07bb,transparent 58%)}
+.lead .frame{min-height:clamp(640px,85svh,950px);display:flex;flex-direction:column;justify-content:space-between;align-items:start;gap:50px;padding:32px 0}
+.logo img{width:110px;filter:brightness(0) invert(1)}
+.pitch p:last-child{max-width:44ch;font-size:clamp(18px,1.45vw,22px);margin-top:26px;text-wrap:pretty}
+.jump{font-size:15px;border-bottom:1px solid #fff9;padding-bottom:5px}
+.hotel .pair,.example{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center;padding-block:clamp(66px,8vw,122px)}
+.hotel .pair p:not(.hm-tag),.bodycopy>p:not(.hm-tag){color:#dddcd4;text-wrap:pretty}
+.bodycopy p+p,.hotel h2+p{margin-top:20px}
+.hotel .example{padding-top:0;grid-template-columns:1.15fr 1fr;border-bottom:1px solid #ffffff33}
+.visual video{width:100%;aspect-ratio:16/9;border-radius:16px;background:black}
+.visual p{font-size:13px;color:#c4c0b9;margin-top:12px}
+.textlink{display:inline-block;margin-top:22px;color:#edd09b;font-size:16px;border-bottom:1px solid #edd09b80;padding-bottom:4px}
+.hotel .hm-proof h2 em{display:inline}
+.photo-pair{display:grid;grid-template-columns:1.2fr 1fr;gap:14px;align-items:center}
+.photo-pair img{border-radius:14px;width:100%;object-fit:cover}
+.photo-pair img:first-child{aspect-ratio:3/4}
+.voucher blockquote{margin:24px 0 0;border-left:2px solid #d8b478;padding-left:22px;font:italic 300 clamp(23px,2.1vw,33px)/1.28 var(--font-serif),Georgia,serif;color:#f2deb6}
+.adapt{padding:clamp(56px,7vw,105px) 0;background:#f5f0e5;color:#201d18}
+.hotel .adapt .hm-tag,.adapt h2 em{color:#755222}
+.adapt ol{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;margin-top:50px;counter-reset:step}
+.adapt li{border-top:1px solid #46321855;padding-top:22px;counter-increment:step}
+.adapt li:before{content:counter(step,decimal-leading-zero);display:block;font:italic 36px var(--font-serif),Georgia,serif;color:#805e29;margin-bottom:25px}
+.adapt li p{margin-top:12px;font-size:16px}
+.hotel form{display:grid;gap:20px}
+.hotel label{font-size:15px}
+.hotel input{display:block;width:100%;border:1px solid #ffffff50;background:#ffffff06;padding:14px;border-radius:9px;font-size:16px;margin-top:7px;color:white}
+.hotel input::placeholder{color:#bbb8ae}
+.hotel button{background:#e8c98c;color:#151511;font-weight:650;font-size:16px;border-radius:50px;padding:16px 18px}
+.hotel button:hover{background:#ffe5b4}
+.hotel small{font-size:13px;color:#c4c0b9}
+.hotel small a{text-decoration:underline}
+.hotel footer{display:flex;padding:30px 0;border-top:1px solid #fff3;gap:20px;font-size:14px}
+.hotel footer a:first-child{margin-right:auto}
+@media(max-width:850px){
+.hotel{font-size:17px}
+.hotel .pair,.hotel .example,.adapt ol{grid-template-columns:1fr;gap:30px}
+.hotel h1{font-size:clamp(42px,10.8vw,67px)}
+.hotel h2{font-size:clamp(37px,8.5vw,56px)}
+.lead .frame{padding:22px 0 34px;gap:32px;min-height:0}
+.pitch{margin-top:clamp(160px,42vw,295px)}
+.hero-photo{height:65%;object-position:52% center}
+.lead:after{background:linear-gradient(0deg,#141612 35%,#141612a8 62%,transparent 83%,#14161291)}
+.logo img{width:85px}
+.adapt li:before{margin-bottom:12px}
+.hotel .example .visual{order:2}
+.hotel .hm-tag{font-size:11px}
+}
+@media(min-width:851px){
+ .hero-photo{left:auto;width:64%;object-position:30% center;mask-image:linear-gradient(90deg,transparent,#000 38%)}
+ .lead:after{background:linear-gradient(90deg,#0e130eb3,transparent 70%),linear-gradient(0deg,#090a07a6,transparent 50%)}
+ .hotel h1{font-size:clamp(54px,5.6vw,89px);max-width:12ch}
+ .pitch p:last-child{max-width:min(42ch,43vw)}
+}

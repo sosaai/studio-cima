@@ -1,0 +1,10 @@
+.hm-proof{padding:clamp(36px,5vw,80px) 0;border-bottom:1px solid #ffffff32;color:#f7f3ea}
+.hm-proof .hm-tag,.hotel .hm-tag{font:600 12px/1.5 var(--font-sans),sans-serif;text-transform:uppercase;letter-spacing:.14em;color:#e5c688;margin-bottom:20px}
+.hm-proof h2{font:300 clamp(37px,4.7vw,74px)/1.07 var(--font-serif),Georgia,serif;letter-spacing:-.04em}
+.hm-proof dl{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:38px}
+.hm-proof dl div{display:flex;flex-direction:column;border-top:1px solid #ffffff42;padding-top:18px}
+.hm-proof dl dd{order:-1;font:300 clamp(38px,4.2vw,70px)/1.1 var(--font-serif),Georgia,serif;color:#e5c688;font-variant-numeric:lining-nums;margin:0 0 12px}
+.hm-proof dt{font-size:16px;line-height:1.4}
+.hm-proof small,.hm-proof .hm-source{color:#c3bfb7;font-size:13px;line-height:1.5;margin-top:6px}
+.hm-proof .hm-source{margin-top:30px;max-width:84ch}
+@media(max-width:850px){.hm-proof dl{grid-template-columns:repeat(2,1fr);gap:24px 12px}.hm-proof dt{font-size:14px}.hm-proof dl dd{font-size:clamp(30px,8vw,52px)}}
