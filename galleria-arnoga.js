@@ -23,3 +23,23 @@
     if (event.key === 'ArrowRight') show(current + 1);
   });
 })();
+
+(() => {
+  const strip = document.querySelector('.ar-strip');
+  if (!strip) return;
+  const list = strip.querySelector('ul');
+  const [prev, next] = strip.querySelectorAll('button');
+  function update() {
+    prev.hidden = list.scrollLeft <= 1;
+    next.hidden = list.scrollLeft + list.clientWidth >= list.scrollWidth - 1;
+  }
+  for (const button of [prev, next]) {
+    button.addEventListener('click', () => list.scrollBy({
+      left: (button === next ? 1 : -1) * list.clientWidth * .85,
+      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
+    }));
+  }
+  list.addEventListener('scroll', update, {passive:true});
+  new ResizeObserver(update).observe(list);
+  update();
+})();
