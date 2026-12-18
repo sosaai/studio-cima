@@ -5,10 +5,10 @@
 <meta property="og:image" content="https://studio-cima.it/images/arnoga/scatto-10.webp">
 <link rel="icon" href="/favicon.ico">
 <link rel="stylesheet" href="/hotel-resort/prova.css"><link rel="stylesheet" href="/hotel-resort/landing.css">
-</head><body class="hotel"><main>
+<link rel="stylesheet" href="/menu-cima.css"></head><body class="hotel"><header class="sticky top-0 z-50 bg-cream/85 backdrop-blur supports-[backdrop-filter]:bg-cream/70"><style>.svc-dd{position:relative;display:inline-flex;align-items:center}.svc-dd-menu{position:absolute;top:100%;left:0;min-width:252px;background:#faf8f2;border:1px solid rgba(20,20,19,.1);border-radius:16px;padding:8px;box-shadow:0 16px 40px rgba(20,20,19,.10);opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .18s,transform .18s;z-index:60}.svc-dd:hover .svc-dd-menu,.svc-dd:focus-within .svc-dd-menu{opacity:1;visibility:visible;transform:translateY(0)}.svc-dd-menu a{display:block;padding:10px 14px;border-radius:10px;font-family:inherit;font-size:14px;line-height:1.25;color:rgba(20,20,19,.72);white-space:nowrap;transition:background .15s}.svc-dd-menu a:hover{background:rgba(20,20,19,.05);color:#141413}.svc-dd-menu .svc-all{margin-top:4px;border-top:1px solid rgba(20,20,19,.08);color:#141413}</style><div class="container-page flex h-16 items-center justify-between md:h-20"><a class="flex items-center gap-3" aria-label="Studio Cima · home" href="/"><img src="/images/cima-logo.png" alt="Studio Cima" style="height:60px;width:auto;display:block"/></a><nav aria-label="Navigazione principale" class="hidden items-center gap-8 md:flex"><a class="font-sans text-sm text-ink/70 transition-colors hover:text-ink" href="/hotel-resort/">Hotel e Resort</a><a class="font-sans text-sm text-ink/70 transition-colors hover:text-ink" href="/lavori">Lavori</a><a class="font-sans text-sm text-ink/70 transition-colors hover:text-ink" href="/servizi">Servizi</a><a class="font-sans text-sm text-ink/70 transition-colors hover:text-ink" href="/chi-siamo">Chi siamo</a><a class="font-sans text-sm text-ink/70 transition-colors hover:text-ink" href="/blog">Blog</a><a class="font-sans text-sm text-ink/70 transition-colors hover:text-ink" href="/contatti">Contatti</a></nav><a class="btn-primary hidden md:inline-flex" href="/hotel-resort/#progetto">Voglio candidarmi ora</a><div class="flex items-center gap-3 md:hidden"><a class="btn-primary" href="/hotel-resort/#progetto">Voglio candidarmi ora</a><button type="button" aria-label="Apri menu" aria-expanded="false" aria-controls="m-nav" onclick="var n=document.getElementById('m-nav');var h=n.hasAttribute('hidden');if(h){n.removeAttribute('hidden')}else{n.setAttribute('hidden','')}this.setAttribute('aria-expanded',h)" style="display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border:1px solid rgba(20,20,19,.2);border-radius:9999px;background:transparent;cursor:pointer;color:#141413"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></div><div id="m-nav" hidden class="md:hidden bg-cream" style="border-top:1px solid rgba(20,20,19,.1)"><nav aria-label="Menu mobile" class="container-page" style="display:flex;flex-direction:column;padding-top:8px;padding-bottom:18px"><a class="font-sans text-ink/80" href="/hotel-resort/" style="padding:13px 0;border-bottom:1px solid rgba(20,20,19,.08)">Hotel e Resort</a><a class="font-sans text-ink/80" href="/lavori" style="padding:13px 0;border-bottom:1px solid rgba(20,20,19,.08)">Lavori</a><a class="font-sans text-ink/80" href="/servizi" style="padding:13px 0;border-bottom:1px solid rgba(20,20,19,.08)">Servizi</a><a class="font-sans text-ink/80" href="/chi-siamo" style="padding:13px 0;border-bottom:1px solid rgba(20,20,19,.08)">Chi siamo</a><a class="font-sans text-ink/80" href="/blog" style="padding:13px 0;border-bottom:1px solid rgba(20,20,19,.08)">Blog</a><a class="font-sans text-ink/80" href="/contatti" style="padding:13px 0">Contatti</a><a class="btn-primary" href="/hotel-resort/#progetto" style="margin-top:16px;justify-content:center">Voglio candidarmi ora</a></nav></div><div class="hairline"></div></header><main>
 <header class="lead">
 <img class="hero-photo" src="/images/arnoga/scatto-10.webp" fetchpriority="high" alt="Una coppia sul balcone di Arnoga con vista sulla Cima Piazzi">
-<div class="frame"><a href="/" class="logo"><img src="/images/cima-logo.png" alt="Studio Cima"></a>
+<div class="frame"><div aria-hidden="true"></div>
 <div class="pitch">
 <p class="hm-tag">Per chi gestisce hotel e resort di montagna</p>
 <h1>Fai conoscere il tuo hotel <em>prima del soggiorno.</em></h1>
@@ -59,8 +59,14 @@
 <button type="submit">Parliamo della tua prima puntata <span>↗</span></button>
 <small>Si aprirà WhatsApp con il messaggio pronto. Decidi tu se inviarlo. <a href="/privacy">Privacy</a></small>
 </form></section>
-</main><footer class="frame"><a href="/">Studio Cima</a><a href="/privacy">Privacy</a><a href="/cookie-policy">Cookie</a></footer>
+</main><footer class="frame"><a href="/">Studio Cima</a><a href="/hotel-resort/">Hotel e Resort</a><a href="/privacy">Privacy</a><a href="/cookie-policy">Cookie</a></footer>
 <script>
+document.querySelector('header.sticky').addEventListener('click', event => {
+ if (event.target.closest('a')) {
+   document.getElementById('m-nav').hidden = true;
+   document.querySelector('[aria-controls="m-nav"]').setAttribute('aria-expanded', 'false');
+ }
+});
 document.getElementById('hotel-brief').addEventListener('submit', event => {
  event.preventDefault();
  const form = event.currentTarget;

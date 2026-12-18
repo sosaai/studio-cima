@@ -1,0 +1,9 @@
+@media(min-width:768px) and (max-width:1023px){
+header nav[aria-label="Navigazione principale"]{gap:clamp(10px,1.7vw,18px)}
+header nav[aria-label="Navigazione principale"] a{font-size:13px;white-space:nowrap}
+header .container-page>a.btn-primary{padding-inline:13px;font-size:13px}
+}
+@media(max-width:374px){header .btn-primary{padding-inline:10px;font-size:12px}}
+#m-nav{max-height:calc(100dvh - 135px);overflow-y:auto}
+body>header.sticky{color:#141413;font:400 16px/1.5 var(--font-sans),sans-serif}
+#progetto{scroll-margin-top:80px}
