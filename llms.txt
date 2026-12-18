@@ -2,14 +2,6 @@
 
 > Studio Cima è lo studio di marketing territoriale per le attività ristorative della Valtellina e Valchiavenna (sede a Sondrio). Aiuta ristoranti, agriturismi, rifugi, bar, hotel e locali a ottenere più clienti e prenotazioni con siti web ad alta conversione, presenza su Google e recensioni, social media, foto e video, campagne pubblicitarie e automazioni. Fondato da Samuele Simonini (parte tecnica) e Robert De Bernardi (acquisizione clienti). Contatti: tel/WhatsApp +39 352 047 9947, email info@studio-cima.it.
 
-## Servizi
-- [Servizi](https://studio-cima.it/servizi): Tutti i servizi di marketing per ristoranti e attività della valle.
-- [Siti web ad alta conversione](https://studio-cima.it/servizi/siti-web): Siti veloci e ottimizzati che trasformano le visite in prenotazioni.
-- [Social media](https://studio-cima.it/servizi/social-media): Gestione e crescita dei canali social del locale.
-- [Contenuti e narrazione](https://studio-cima.it/servizi/contenuti): Contenuti che costruiscono fiducia e fanno scegliere il tuo locale.
-- [Foto e video](https://studio-cima.it/servizi/foto-video): Shooting fotografici e video professionali di piatti e locale.
-- [Acquisizione clienti](https://studio-cima.it/servizi/acquisizione-clienti): Campagne e sistemi per portare clienti veri al ristorante.
-- [Automazioni e CRM](https://studio-cima.it/servizi/automazioni-crm): Automazioni di prenotazione, follow-up e fidelizzazione.
 
 ## Soluzioni per tipo di attività
 - [Pizzerie](https://studio-cima.it/marketing-pizzerie-valtellina): Marketing dedicato per pizzerie in Valtellina e Valchiavenna.
@@ -25,18 +17,6 @@
 - [Hotel e B&B](https://studio-cima.it/marketing-hotel-bb): Marketing dedicato per hotel e b&b in Valtellina e Valchiavenna.
 - [Catering, banqueting e matrimoni](https://studio-cima.it/marketing-catering-banqueting): Marketing dedicato per catering, banqueting e matrimoni in Valtellina e Valchiavenna.
 
-## Servizi specifici
-- [Menu digitale QR](https://studio-cima.it/menu-digitale-qr-ristoranti): Menu QR aggiornabile e multilingua, senza app.
-- [Google Business Profile](https://studio-cima.it/google-business-profile-ristoranti): Scheda Google ottimizzata e local SEO per comparire su Maps.
-- [Recensioni Google](https://studio-cima.it/recensioni-google-ristoranti): Strategia e automazioni per più recensioni positive.
-- [Foto e video food](https://studio-cima.it/fotografo-food-valtellina): Food photography e video per social e sito.
-- [Prenotazioni online](https://studio-cima.it/prenotazioni-online-ristoranti): Sistema di prenotazione sul sito, riduce i no-show.
-- [Google e Meta Ads](https://studio-cima.it/google-ads-meta-ads-ristoranti): Campagne a pagamento con focus sui coperti e sul ROAS.
-- [TikTok e Reels](https://studio-cima.it/tiktok-reels-ristoranti): Video brevi per visibilità locale e nuovi clienti.
-- [WhatsApp marketing](https://studio-cima.it/whatsapp-marketing-ristoranti): Automazioni WhatsApp per conferme, follow-up e offerte.
-- [Email e fidelizzazione](https://studio-cima.it/email-marketing-fidelizzazione-ristoranti): Newsletter e automazioni per far tornare i clienti.
-- [Branding e logo](https://studio-cima.it/branding-logo-ristoranti): Identità visiva e logo coordinato per il locale.
-- [Riprese drone](https://studio-cima.it/riprese-drone-ristoranti): Riprese aeree con pilota ENAC per video suggestivi.
 
 ## Zone servite
 - [Sondrio](https://studio-cima.it/marketing-ristoranti-sondrio): Marketing per ristoranti a Sondrio.
