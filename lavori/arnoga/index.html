@@ -73,16 +73,9 @@ h1{font-size:clamp(50px,4.87vw,77px);line-height:1.025;letter-spacing:-.047em}
 .ar-story .argomento h2{font-size:clamp(47px,4.7vw,80px);line-height:1.04;letter-spacing:-.043em;text-wrap:balance}
 .ar-story .argomento h2 em{display:block;color:#ecd09c}
 .ar-story .argomento h2+p{font:400 clamp(18px,1.4vw,22px)/1.53 var(--font-sans),sans-serif;margin:20px 0 25px;max-width:40ch;color:#eee9df;text-wrap:pretty}
-#apri-conti{display:inline-flex;align-items:center;gap:15px;justify-content:center;cursor:pointer;text-align:left;background:#f0d7a4;color:#221c0f;padding:12px 21px;min-height:48px;font-size:16px}
-#apri-conti:hover{background:#ffe5ba}
-#apri-conti span{font-size:20px}
 .ar-story .argomento .riservato{font-size:14px;color:#ded6c9;margin-top:16px}
-.esempio-costi{padding:10px 0 10px clamp(36px,4vw,67px);border-left:1px solid #fff3d942}
-.ar-story .esempio-costi p{font:400 clamp(29px,2.4vw,40px)/1.2 var(--font-serif),Georgia,serif;letter-spacing:-.03em;max-width:23ch;text-wrap:balance}
-.ar-story .esempio-costi .nota-titolo{font:600 12px/1.6 var(--font-sans),sans-serif;letter-spacing:.11em;text-transform:uppercase;color:#ead19e;margin:0 0 11px}
-.esempio-costi .linea{width:100%;height:1px;background:#fff3d942;margin-block:32px}
 #conti{background:#fffaf0;color:#272218;padding:clamp(21px,2.4vw,38px);border-radius:22px;scroll-margin-top:94px}
-#conti[hidden],.esempio-costi[hidden],#conti [hidden]{display:none!important}
+#conti [hidden]{display:none!important}
 .intestazione-conti{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .ar-story .intestazione-conti h3{font:400 clamp(32px,3vw,44px)/1.12 var(--font-serif),Georgia,serif;letter-spacing:-.04em}
 #azzera-conti{min-height:42px;font-size:14px;color:#604416;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
@@ -116,10 +109,8 @@ h1{font-size:clamp(50px,4.87vw,77px);line-height:1.025;letter-spacing:-.047em}
  .bilancio{grid-template-columns:1fr;gap:26px}
  .ar-story .argomento h2{font-size:clamp(38px,7vw,56px)}
  .ar-story .argomento h2+p{font-size:17px}
- .esempio-costi{display:none}
  #conti{scroll-margin-top:78px;padding:23px}
  #costi{padding:42px 0}
- .bilancio:has([hidden]#conti){gap:0}
 }
 @media(max-width:520px){
  #conti{padding:18px 16px;border-radius:16px}
@@ -128,7 +119,6 @@ h1{font-size:clamp(50px,4.87vw,77px);line-height:1.025;letter-spacing:-.047em}
  #conti .importo span{padding-right:7px}
  #conti .importo input{padding-left:8px}
  #conti .importo input::placeholder{font-size:13px}
- #apri-conti{font-size:15px;padding-inline:16px}
  .ar-story .argomento .ar-kicker{font-size:11px}
  .ar-story .argomento h2 em{display:inline}
  .ar-story .argomento .riservato{font-size:14px}
@@ -148,7 +138,6 @@ h1{font-size:clamp(50px,4.87vw,77px);line-height:1.025;letter-spacing:-.047em}
 #conti .importo{border-color:#948d82}
 #conti .intestazione-conti h3{line-height:1.15}
 #conti .avviso{word-break:normal;overflow-wrap:anywhere}
-#costi .esempio-costi p{max-width:28ch}
 #costi .argomento h2 em{font-weight:360}
 #costi .argomento h2+p{margin:17px 0 22px}
 #costi .argomento .riservato{margin-top:14px}
@@ -166,16 +155,10 @@ h1{font-size:clamp(50px,4.87vw,77px);line-height:1.025;letter-spacing:-.047em}
 #altri-reel img{border-radius:11px;aspect-ratio:9/16;background:#eee7d9}
 .caption{display:block;margin-top:13px;font-size:15px;font-weight:500;line-height:1.42;text-wrap:balance}
 #visibilita{grid-column:1/-1;border-block:1px solid var(--riga)}
-#visibilita summary{display:flex;align-items:center;justify-content:space-between;cursor:pointer;list-style-type:none;gap:16px;padding:21px 0;font:400 clamp(24px,2.3vw,34px)/1.14 var(--font-serif);letter-spacing:-.035em}
-#visibilita summary::-webkit-details-marker{display:none}
-#visibilita summary i{flex-shrink:0;display:grid;place-items:center;width:44px;height:44px;background:#ebe3d0;border-radius:50%;font:300 28px/1 var(--font-sans)}
-#visibilita summary i:before{content:"+"}
+#visibilita h3{padding:21px 0;font:400 clamp(24px,2.3vw,34px)/1.14 var(--font-serif);letter-spacing:-.035em}
 #visibilita[open] summary i:before{content:"−"}
-#hm-data{padding:14px 0 26px}#hm-data dl{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-bottom:22px}
-#hm-data dl div{display:flex;flex-direction:column;gap:7px;min-width:0}
-#hm-data dt{font-size:15px;color:#454538;line-height:1.42}
-#hm-data dd{font:400 clamp(30px,3.8vw,54px)/1.06 var(--font-serif);letter-spacing:-.04em;margin-top:auto}
-#hm-data p{font-size:15px;max-width:78ch;color:#5a594e}
+#hm-data{display:flex;align-items:baseline;gap:8px 20px;flex-wrap:wrap;padding:0 0 26px;color:#39614d;font-size:clamp(18px,2vw,26px)}
+#hm-data strong{font:400 clamp(44px,6vw,80px)/1.06 var(--font-serif);letter-spacing:-.04em}
 #parliamone{padding:clamp(62px,7vw,114px) 0;text-align:center;outline:none;background:#ede7d9}
 #parliamone .ar-kicker{justify-content:center;gap:0}#parliamone .ar-kicker:before{content:none}
 #parliamone h2{font-size:clamp(48px,4.7vw,72px)}
@@ -184,7 +167,6 @@ h1{font-size:clamp(50px,4.87vw,77px);line-height:1.025;letter-spacing:-.047em}
 #parliamone .email{font-size:15px;color:#514937;margin:16px auto 0}
 footer{width:min(calc(100% - var(--bordo)*2),var(--larghezza));margin:auto;min-height:76px;font:400 14px/1.4 var(--font-sans);display:flex;align-items:center;justify-content:space-between;gap:14px;color:#554e3e}
 :focus-visible{outline:3px solid #956526;outline-offset:5px}
-#apri-conti:focus-visible{outline-color:#fffdf8}
 :where(button,a,summary,input){scroll-margin-block:12px}
 [hidden]{display:none!important}
 @media(min-width:1700px){.immagine{right:calc((100vw - 1660px)/2);border-radius:12px;overflow:hidden}}
@@ -209,7 +191,6 @@ footer{width:min(calc(100% - var(--bordo)*2),var(--larghezza));margin:auto;min-h
  .presentazione-piano{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;gap:5%}
  .presentazione-piano>p{margin:0}
  #altri-reel{gap:16px}
- #hm-data dl{grid-template-columns:repeat(2,1fr)}
  #costi .argomento h2+p{max-width:54ch}
  #costi .argomento h2 em{display:inline}
 }
@@ -245,9 +226,7 @@ footer{width:min(calc(100% - var(--bordo)*2),var(--larghezza));margin:auto;min-h
  #altri-reel img{border-radius:8px}
  .evidenza .reel .icona{height:41px;width:41px;right:13px;top:auto;bottom:48px}.reel .icona{height:28px;width:28px;right:6px;top:6px;font-size:16px}
  .caption{font-size:13px;line-height:1.36;letter-spacing:-.012em;margin-top:10px}
- #visibilita summary{padding:16px 0;font-size:clamp(23px,6.2vw,29px)}
- #hm-data dl{gap:22px 15px}
- #hm-data dd{font-size:clamp(29px,9.1vw,38px)}#hm-data dt,#hm-data p{font-size:14px}
+ #visibilita h3{padding:16px 0;font-size:clamp(23px,6.2vw,29px)}
  #parliamone{padding:48px 0}
  #parliamone h2{font-size:clamp(36px,9.5vw,52px)}
  #parliamone h2+p{font-size:16.5px;margin:18px auto 23px}
@@ -297,6 +276,23 @@ footer{width:min(calc(100% - var(--bordo)*2),var(--larghezza));margin:auto;min-h
 .legali{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center}.legali a{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:720px){footer{flex-wrap:wrap;gap:9px;padding-block:16px}.legali{width:100%;order:3;justify-content:space-between}}
 #visibilita,#hm-data{scroll-margin-top:calc(var(--testa) + 10px)}
+.metodo{padding-block:clamp(48px,6vw,96px);border-top:1px solid var(--riga)}
+.metodo,.domande{scroll-margin-top:var(--testa)}
+.metodo h3{margin:0;font:400 clamp(23px,2vw,30px)/1.15 var(--font-serif);letter-spacing:-.03em}
+.passi{list-style:none;counter-reset:passo;margin:clamp(28px,3.4vw,52px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,3vw,48px)}
+.passi li{counter-increment:passo}
+.passi li:before{content:counter(passo);display:block;font:400 clamp(34px,3vw,46px)/1 var(--font-serif);color:var(--bronzo);margin-bottom:14px}
+.passi p{margin-top:10px;font-size:17px;line-height:1.5;color:#454538}
+.domande{display:grid;grid-template-columns:32% auto;gap:28px 6%;padding-block:clamp(48px,6vw,96px)}
+.domande summary{display:flex;align-items:center;justify-content:space-between;gap:16px;cursor:pointer;list-style-type:none;min-height:44px;padding:17px 0;font-size:18px;font-weight:500;line-height:1.35}
+.domande summary::-webkit-details-marker{display:none}
+.domande summary i{flex-shrink:0;display:grid;place-items:center;width:34px;height:34px;background:#ebe3d0;border-radius:50%;font:300 23px/1 var(--font-sans)}
+.domande summary i:before{content:"+"}.domande details[open] summary i:before{content:"−"}
+.domande details{border-bottom:1px solid var(--riga)}.domande details:first-child{border-top:1px solid var(--riga)}
+.domande details p{padding:0 50px 20px 0;font-size:17px;line-height:1.5;color:#454538}
+.domande details a{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:900px){.domande{grid-template-columns:1fr}}
+@media(max-width:720px){.metodo,.domande{padding-block:40px}.passi{grid-template-columns:1fr;gap:20px}.passi li{display:grid;grid-template-columns:34px 1fr}.passi li:before{grid-row:1/3;font-size:32px;margin:0}.passi p{margin-top:6px;font-size:16.5px}.domande details p{font-size:16.5px}.domande summary{font-size:17px}.domande details p{padding-right:0}}
 </style>
 </head>
 <body>
@@ -333,25 +329,26 @@ footer{width:min(calc(100% - var(--bordo)*2),var(--larghezza));margin:auto;min-h
    </a>
   </div>
  </section>
+ <section class="metodo container-page" id="come-funziona" aria-labelledby="titolo-metodo">
+  <p class="ar-kicker">Come funziona</p>
+  <h2 id="titolo-metodo">Dai video <em>alle richieste in hotel.</em></h2>
+  <ol class="passi">
+   <li><h3>Scegliamo le date</h3><p>Ci dici quale periodo vorresti riempire meglio. In 15 minuti ti mostriamo come imposteremmo l’annuncio.</p></li>
+   <li><h3>Giriamo i video</h3><p>Veniamo in hotel per le riprese e ne ricaviamo i Reel per Instagram e Facebook.</p></li>
+   <li><h3>Facciamo partire gli annunci</h3><p>Chi è interessato scrive direttamente al tuo hotel. Poi contiamo con la reception richieste e conferme.</p></li>
+  </ol>
+ </section>
  <section id="costi" aria-labelledby="titolo-costi">
  <div class="container-page bilancio">
   <div class="argomento">
    <p class="ar-kicker">A parità di tariffa</p>
    <h2 id="titolo-costi">Quando conviene <em>il canale diretto?</em></h2>
    <p>Inserisci il valore di un soggiorno e la percentuale che paghi al portale. Scoprirai quanto puoi spendere per ricevere la stessa prenotazione direttamente.</p>
-   <button id="apri-conti" class="btn-primary" type="button" aria-expanded="false" aria-controls="conti">Fai il conto con i tuoi dati <span aria-hidden="true">↓</span></button>
    <p class="riservato">Il calcolo avviene solo sul tuo dispositivo.</p>
   </div>
-  <div class="esempio-costi" id="esempio-conti">
-   <p class="nota-titolo">Sul portale</p>
-   <p>Valore del soggiorno <span aria-hidden="true">×</span> <span class="sr-only">per</span> percentuale di commissione</p>
-   <div class="linea"></div>
-   <p class="nota-titolo">Sul canale diretto</p>
-   <p>Costi totali della campagna <span aria-hidden="true">÷</span> <span class="sr-only">divisi per</span> prenotazioni dirette ottenute</p>
-  </div>
-  <div id="conti" class="conti" role="region" aria-label="Confronta i costi" hidden>
-   <div class="intestazione-conti"><h3>Confronta i costi</h3><button type="button" id="azzera-conti">Azzera</button></div>
-   <p id="avvertenza">Usa i tuoi dati. Il calcolo riguarda un singolo soggiorno a parità di tariffa e condizioni.</p>
+  <div id="conti" class="conti" role="region" aria-labelledby="titolo-conti">
+   <div class="intestazione-conti"><h3 id="titolo-conti">Fai il conto con i tuoi dati</h3><button type="button" id="azzera-conti">Azzera</button></div>
+   <p id="avvertenza">Il calcolo riguarda un singolo soggiorno a parità di tariffa e condizioni.</p>
    <div class="coppia">
     <div><label for="importo">Importo soggetto a commissione</label><div class="importo"><input id="importo" type="text" spellcheck="false" inputmode="decimal" autocomplete="off" aria-describedby="importo-errore" maxlength="24" placeholder="Importo"><span>€</span></div><p id="importo-errore" class="avviso" aria-live="polite" hidden></p></div>
     <div><label for="percentuale">Commissione del portale</label><div class="importo"><input id="percentuale" type="text" spellcheck="false" inputmode="decimal" autocomplete="off" aria-describedby="percentuale-errore" maxlength="14" placeholder="Percentuale"><span>%</span></div><p id="percentuale-errore" class="avviso" aria-live="polite" hidden></p></div>
@@ -392,20 +389,28 @@ footer{width:min(calc(100% - var(--bordo)*2),var(--larghezza));margin:auto;min-h
     <span class="icona" aria-hidden="true">↗</span><span class="caption">I vini della Valtellina</span>
    </a>
   </div>
-  <details id="visibilita">
-   <summary><span>I dati social <em>di novembre</em></span><i aria-hidden="true"></i></summary>
-   <div id="hm-data">
-    <dl><div><dt>Visualizzazioni Instagram</dt><dd>110.690</dd></div><div><dt>Visualizzazioni Facebook</dt><dd>295.057</dd></div><div><dt>Visualizzazioni YouTube</dt><dd>16.001</dd></div><div><dt>Nuovi follower netti su Instagram</dt><dd>+210</dd></div></dl>
-    <p>Fonte Metricool, novembre 2026. I dati includono tutti i contenuti di ciascun profilo. Una persona può generare più visualizzazioni. Il progetto è in corso e stiamo ancora verificando le prenotazioni dirette.</p>
-   </div>
-  </details>
+  <div id="visibilita">
+   <h3>I dati social <em>dal 15 ottobre ad oggi</em></h3>
+   <p id="hm-data"><strong>+697.947</strong> account raggiunti a costo zero</p>
+  </div>
+ </section>
+ <section class="domande container-page" id="domande" aria-labelledby="titolo-domande">
+  <div><p class="ar-kicker">Prima di sentirci</p>
+  <h2 id="titolo-domande">Cinque domande <em>prima di partire.</em></h2></div>
+  <div class="elenco">
+   <details><summary><span>Siete un altro portale?</span><i aria-hidden="true"></i></summary><p>No, siamo un’agenzia. Giriamo i video e gestiamo gli annunci. Chi è interessato scrive direttamente al tuo hotel.</p></details>
+   <details><summary><span>Devo lasciare Booking?</span><i aria-hidden="true"></i></summary><p>No. Il canale diretto si affianca ai portali. Con il <a href="#costi">calcolo in questa pagina</a> vedi quanto puoi spendere per ricevere la stessa prenotazione direttamente.</p></details>
+   <details><summary><span>Riceviamo già quasi tutto diretto. Ci serve?</span><i aria-hidden="true"></i></summary><p>Sì. Oltre ad aiutarti a risparmiare sulle commissioni dei portali, lavoriamo per aumentare le prenotazioni anche se le ricevi già tutte direttamente. Per esempio, se hai camere libere durante la settimana, creiamo video e annunci per attirare ospiti proprio in quelle date.</p></details>
+   <details><summary><span>Siamo in stagione e non ho tempo.</span><i aria-hidden="true"></i></summary><p>Per vedere un’idea sul tuo albergo bastano 15 minuti. Se ti interessa, decidiamo insieme quando partire.</p></details>
+   <details><summary><span>Che risultati avete ottenuto con l’Arnoga?</span><i aria-hidden="true"></i></summary><p>Il progetto è in corso e stiamo ancora verificando le prenotazioni dirette. Per ora puoi vedere i Reel e i <a href="#visibilita">dati social dal 15 ottobre ad oggi</a>.</p></details>
+  </div>
  </section>
  <section id="parliamone" aria-labelledby="titolo-incontro" tabindex="-1">
   <div class="container-page">
    <p class="ar-kicker">Samuele e Robert · Studio Cima</p>
    <h2 id="titolo-incontro">Un’idea per il tuo albergo, <em>in 15 minuti.</em></h2>
    <p>Scegli un periodo in cui vorresti più prenotazioni dirette. Ti mostriamo come imposteremmo un annuncio per quelle date e valutiamo insieme quanto conviene investire.</p>
-   <a class="btn-primary" href="https://wa.me/393520479947" rel="noreferrer noopener" target="_blank">Parliamone su WhatsApp <span aria-hidden="true">↗</span></a>
+   <a class="btn-primary" href="https://wa.me/393511334151" rel="noreferrer noopener" target="_blank">Parliamone su WhatsApp <span aria-hidden="true">↗</span></a>
    <p class="email">Puoi anche rispondere alla nostra email.</p>
   </div>
  </section>
@@ -416,7 +421,6 @@ footer{width:min(calc(100% - var(--bordo)*2),var(--larghezza));margin:auto;min-h
  function apriSezione(){
   const hash=location.hash;
   if(hash==='#hm-data'||hash==='#visibilita'){
-   byId('visibilita').open=true;
    byId('visibilita').scrollIntoView({block:'start',behavior:'instant'});
   }else if(['#arnoga-origini','#arnoga-decanter','#arnoga-cantina','#arnoga-serie'].includes(hash)){
    byId('piano').scrollIntoView({block:'start',behavior:'instant'});
@@ -424,19 +428,7 @@ footer{width:min(calc(100% - var(--bordo)*2),var(--larghezza));margin:auto;min-h
  }
  window.addEventListener('load',apriSezione);
  window.addEventListener('hashchange',apriSezione);
- const btn=byId('apri-conti'), panel=byId('conti'), example=byId('esempio-conti'),inputs=[byId('importo'),byId('percentuale'),byId('diretto')];
- const reduce=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
- const scroll=el=>el.scrollIntoView({block:'start',behavior:reduce()?'instant':'smooth'});
- function toggle(open) {
-  btn.setAttribute('aria-expanded',String(open));panel.hidden=!open;example.hidden=open;
-  btn.firstChild.textContent=open?'Chiudi il confronto ':'Fai il conto con i tuoi dati ';
-  btn.querySelector('span').textContent=open?'↑':'↓';
-  if(open){
-   if(matchMedia('(max-width:900px)').matches){panel.setAttribute('tabindex','-1');panel.focus({preventScroll:true});scroll(panel)}
-   else inputs[0].focus({preventScroll:true});
-  }else if(!open)scroll(byId('costi'));
- }
- btn.addEventListener('click',()=>toggle(panel.hidden));
+ const inputs=[byId('importo'),byId('percentuale'),byId('diretto')];
  const euro=new Intl.NumberFormat('it-IT',{style:'currency',currency:'EUR',minimumFractionDigits:2,maximumFractionDigits:2});
  const money=n=>euro.format(n/100);
  function read(e){
