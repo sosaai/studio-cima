@@ -297,6 +297,26 @@ footer{width:min(calc(100% - var(--bordo)*2),var(--larghezza));margin:auto;min-h
 .legali{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center}.legali a{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:720px){footer{flex-wrap:wrap;gap:9px;padding-block:16px}.legali{width:100%;order:3;justify-content:space-between}}
 #visibilita,#hm-data{scroll-margin-top:calc(var(--testa) + 10px)}
+.metodo{padding-block:clamp(48px,6vw,96px);border-top:1px solid var(--riga)}
+.metodo,.domande{scroll-margin-top:var(--testa)}
+.metodo h3{margin:0;font:400 clamp(23px,2vw,30px)/1.15 var(--font-serif);letter-spacing:-.03em}
+.passi{list-style:none;counter-reset:passo;margin:clamp(28px,3.4vw,52px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,3vw,48px)}
+.passi li{counter-increment:passo}
+.passi li:before{content:counter(passo);display:block;font:400 clamp(34px,3vw,46px)/1 var(--font-serif);color:var(--bronzo);margin-bottom:14px}
+.passi p{margin-top:10px;font-size:17px;line-height:1.5;color:#454538}
+.compiti{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,3vw,48px);margin-top:clamp(32px,3.6vw,56px);padding:clamp(22px,2.6vw,38px);background:#eae5d8;border-radius:16px}
+.compiti ul{margin:14px 0 0;padding:0;list-style:none}
+.compiti li{font-size:17px;line-height:1.45;padding:10px 0;border-top:1px solid #cfc5b1;color:#3c3b30}
+.domande{display:grid;grid-template-columns:32% auto;gap:28px 6%;padding-block:clamp(48px,6vw,96px)}
+.domande summary{display:flex;align-items:center;justify-content:space-between;gap:16px;cursor:pointer;list-style-type:none;min-height:44px;padding:17px 0;font-size:18px;font-weight:500;line-height:1.35}
+.domande summary::-webkit-details-marker{display:none}
+.domande summary i{flex-shrink:0;display:grid;place-items:center;width:34px;height:34px;background:#ebe3d0;border-radius:50%;font:300 23px/1 var(--font-sans)}
+.domande summary i:before{content:"+"}.domande details[open] summary i:before{content:"−"}
+.domande details{border-bottom:1px solid var(--riga)}.domande details:first-child{border-top:1px solid var(--riga)}
+.domande details p{padding:0 50px 20px 0;font-size:17px;line-height:1.5;color:#454538}
+.domande details a{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:900px){.domande{grid-template-columns:1fr}}
+@media(max-width:720px){.metodo,.domande{padding-block:40px}.passi{grid-template-columns:1fr;gap:20px}.passi li{display:grid;grid-template-columns:34px 1fr}.passi li:before{grid-row:1/3;font-size:32px;margin:0}.passi p{margin-top:6px;font-size:16.5px}.compiti{grid-template-columns:1fr}.compiti li,.domande details p{font-size:16.5px}.domande summary{font-size:17px}.domande details p{padding-right:0}}
 </style>
 </head>
 <body>
@@ -331,6 +351,19 @@ footer{width:min(calc(100% - var(--bordo)*2),var(--larghezza));margin:auto;min-h
     <span class="icona" aria-hidden="true"><svg width="14" height="16" viewBox="0 0 14 16"><path fill="currentColor" d="M1 1.6c0-.9.85-1.3 1.59-.88l10.26 6.37a1.05 1.05 0 0 1 0 1.82L2.59 15.28c-.74.43-1.59.02-1.59-.88Z"/></svg></span>
     <span class="vedi">Apri il Reel su Instagram <span aria-hidden="true">↗</span></span>
    </a>
+  </div>
+ </section>
+ <section class="metodo container-page" id="come-funziona" aria-labelledby="titolo-metodo">
+  <p class="ar-kicker">Come funziona</p>
+  <h2 id="titolo-metodo">Dai video <em>alle richieste in hotel.</em></h2>
+  <ol class="passi">
+   <li><h3>Scegliamo le date</h3><p>Ci dici quale periodo vorresti riempire meglio. In 15 minuti ti mostriamo come imposteremmo l’annuncio.</p></li>
+   <li><h3>Giriamo i video</h3><p>Veniamo in hotel per le riprese e ne ricaviamo i Reel per Instagram e Facebook.</p></li>
+   <li><h3>Facciamo partire gli annunci</h3><p>Chi è interessato scrive direttamente al tuo hotel. Poi contiamo con la reception richieste e conferme.</p></li>
+  </ol>
+  <div class="compiti">
+   <div><h3>Ce ne occupiamo noi</h3><ul><li>Idee, riprese e montaggio</li><li>Annunci su Instagram e Facebook</li><li>Calcolo di quanto costa ogni conferma</li></ul></div>
+   <div><h3>Resta a te</h3><ul><li>Aprirci gli spazi per le riprese</li><li>Rispondere a chi chiede un soggiorno</li><li>Dirci quali richieste diventano prenotazioni</li></ul></div>
   </div>
  </section>
  <section id="costi" aria-labelledby="titolo-costi">
@@ -399,6 +432,17 @@ footer{width:min(calc(100% - var(--bordo)*2),var(--larghezza));margin:auto;min-h
     <p>Fonte Metricool, novembre 2026. I dati includono tutti i contenuti di ciascun profilo. Una persona può generare più visualizzazioni. Il progetto è in corso e stiamo ancora verificando le prenotazioni dirette.</p>
    </div>
   </details>
+ </section>
+ <section class="domande container-page" id="domande" aria-labelledby="titolo-domande">
+  <div><p class="ar-kicker">Prima di sentirci</p>
+  <h2 id="titolo-domande">Cinque domande <em>prima di partire.</em></h2></div>
+  <div class="elenco">
+   <details><summary><span>Siete un altro portale?</span><i aria-hidden="true"></i></summary><p>No, siamo un’agenzia. Giriamo i video e gestiamo gli annunci. Chi è interessato scrive direttamente al tuo hotel.</p></details>
+   <details><summary><span>Devo lasciare Booking?</span><i aria-hidden="true"></i></summary><p>No. Il canale diretto si affianca ai portali. Con il <a href="#costi">calcolo in questa pagina</a> vedi quanto puoi spendere per ricevere la stessa prenotazione direttamente.</p></details>
+   <details><summary><span>Riceviamo già quasi tutto diretto. Ci serve?</span><i aria-hidden="true"></i></summary><p>Forse no. Può esserti utile se hai date che vorresti riempire meglio, per esempio le notti da domenica a giovedì.</p></details>
+   <details><summary><span>Siamo in stagione e non ho tempo.</span><i aria-hidden="true"></i></summary><p>Per vedere un’idea sul tuo albergo bastano 15 minuti. Se ti interessa, decidiamo insieme quando partire.</p></details>
+   <details><summary><span>Che risultati avete ottenuto con l’Arnoga?</span><i aria-hidden="true"></i></summary><p>Il progetto è in corso e stiamo ancora verificando le prenotazioni dirette. Per ora puoi vedere i Reel e i <a href="#visibilita">dati social di novembre</a>.</p></details>
+  </div>
  </section>
  <section id="parliamone" aria-labelledby="titolo-incontro" tabindex="-1">
   <div class="container-page">
