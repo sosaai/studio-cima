@@ -261,16 +261,11 @@ main>section:nth-child(4),.sec-center{width:100%;padding-inline:max(var(--gut),(
 .ar-strip button{color:var(--gold)}
 .bio-title{color:var(--ink)}
 
-/* Con un solo caso studio, la navigazione rimane visibile anche su telefono. */
+/* Le due voci della testata restano sempre visibili. */
+.home .site-head>.container-page>nav{display:flex}
+.home .site-head>.container-page>a.btn-primary{display:inline-flex}
+.home .site-head nav a{padding:10px 0;display:inline-flex;align-items:center;gap:.7em}
+.home .site-head nav a::before{content:"";width:.48em;height:.48em;background:#b88a39;transform:rotate(45deg)}
 @media(max-width:800px){
- .home .site-head>.container-page>nav{display:flex}
- .home .site-head>.container-page>a.btn-primary{display:inline-flex}
- .home .site-head nav a{padding:10px 0}
-}
-@media(max-width:470px){
- .home .site-head nav a span{display:none}
-}
-@media(max-width:355px){
- .home .site-head .brand{width:76px}
- .home .site-head>.container-page .btn-primary{font-size:11.5px}
+ .home .site-head>.container-page>nav,.home .site-head>.container-page .btn-primary{font-size:14px}
 }

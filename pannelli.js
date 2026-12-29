@@ -37,8 +37,8 @@ document.getElementById('hotel-brief')?.addEventListener('submit', event => {
    field.value = field.value.trim();
    if (!field.reportValidity()) return;
  }
- const [hotel, period, offer] = fields.map(field => field.value);
+ const [hotel, period, rooms] = fields.map(field => field.value);
  const url = new URL(form.action);
- url.searchParams.set('text', 'Ciao Studio Cima, vorrei parlare della prima puntata per '+hotel+'.\nPeriodo: '+period+'\nProposta: '+offer);
+ url.searchParams.set('text', 'Ciao Studio Cima, vorrei valutare una campagna per '+hotel+'.\nPeriodo: '+period+'\nCamere disponibili: '+rooms);
  window.open(url.href, '_blank', 'noopener,noreferrer');
 });

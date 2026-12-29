@@ -226,3 +226,7 @@ footer { background: white; border-top: 1px solid var(--rule); padding: 22px max
 .apertura .ar-kicker{color:#85601e}
 #parliamone a.btn-primary,.apertura .btn-primary{color:var(--ink);background:var(--accent)}
 #parliamone a.btn-primary:hover,.apertura .btn-primary:hover{color:var(--accent);background:var(--ink)}
+
+.testata .torna-home { display:inline-flex; padding:10px 0; align-items:center; gap:.68em; font-weight:550; letter-spacing:-.035em; font-size:clamp(15px,1.14vw,23px) }
+.torna-home::before { content:"←"; font-size:1.15em; color:#85601e }
+.torna-home:hover { color:#85601e }

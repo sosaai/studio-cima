@@ -4,10 +4,12 @@ const path = require('node:path');
 const assert = require('node:assert/strict');
 
 const out = path.join(__dirname, 'dist');
-const pages = ['index.html', 'lavori/arnoga/index.html'];
+const pages = ['index.html', 'caso-studio/index.html'];
 const assets = new Set(['robots.txt', 'sitemap.xml', 'llms.txt']);
 const policies = ['privacy', 'cookie-policy', 'note-legali'];
-const read = file => fs.readFileSync(path.join(__dirname, file), 'utf8');
+// La cartella storica di Arnoga conserva i sorgenti del caso studio.
+const sourcePath = file => path.join(__dirname, file.replace(/^caso-studio\//, 'lavori/arnoga/'));
+const read = file => fs.readFileSync(sourcePath(file), 'utf8');
 
 function dialog(id, body) {
   const title = id + '-titolo';
@@ -33,15 +35,16 @@ const notices = policies.map(id => {
 const brief = read('hotel-resort/index.html').match(/<section [^>]*id="progetto">([\s\S]+?)<\/section>/)?.[1];
 assert.ok(brief?.includes('id="hotel-brief"'), 'Modulo di candidatura assente');
 const project = dialog('progetto', brief);
+const calculator = dialog('roi', read('roi.html.inc'));
 
 fs.rmSync(out, {recursive: true, force: true});
 for (const file of pages) {
-  const panels = file === 'index.html' ? project + '\n' + notices : notices;
+  const panels = [file === 'index.html' ? project : '', calculator, notices].join('\n');
   const source = read(file);
   assert.ok(source.includes('<!-- pannelli -->'));
   const html = source.replace('<!-- pannelli -->', () => panels);
   for (const [, url] of html.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)) {
-    if (url.startsWith('/')) assert.ok(['/', '/lavori/arnoga/'].includes(url), 'Link inatteso: ' + url);
+    if (url.startsWith('/')) assert.ok(['/', '/caso-studio/'].includes(url), 'Link inatteso: ' + url);
     if (url.startsWith('#')) assert.ok(html.includes('id="' + url.slice(1) + '"'), 'Ancora mancante: ' + url);
   }
   for (const [, asset] of html.matchAll(/(?:href|src|poster|content)="(?:https:\/\/studio-cima\.it)?\/([\w./-]+\.(?:css|js|mp4|svg|jpe?g|woff2|webp|ico|png))(?:[?#][^"]*)?"/g)) {
@@ -59,6 +62,6 @@ for (const file of assets) {
   }
   const dest = path.join(out, file);
   fs.mkdirSync(path.dirname(dest), {recursive: true});
-  fs.copyFileSync(path.join(__dirname, file), dest);
+  fs.copyFileSync(sourcePath(file), dest);
 }
 console.log(`Sito generato con ${pages.length} pagine e ${assets.size} risorse.`);

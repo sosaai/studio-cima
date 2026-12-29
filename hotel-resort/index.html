@@ -78,12 +78,12 @@
 <ol><li><b>Partiamo da una domanda</b><p>«Posso usare la spa anche dopo il check-out?» Se la tua offerta lo prevede, mostriamo come funziona l’ultimo giorno in hotel.</p></li>
 <li><b>Diamo un motivo per scrivere</b><p>Nel Reel invitiamo a commentare “SPA” per ricevere le date e le condizioni del soggiorno infrasettimanale.</p></li>
 <li><b>Seguiamo le richieste</b><p>La reception risponde con una proposta. Teniamo separati i commenti, le richieste di preventivo e le prenotazioni confermate.</p></li></ol></div></section>
-<section class="frame pair" id="progetto"><div><p class="hm-tag">Il tuo progetto</p><h2>Parliamo della tua <em>prima puntata.</em></h2><p>Indicaci la struttura e il periodo che vuoi promuovere. Partiremo da qui per scegliere insieme la prima storia da raccontare.</p></div>
+<section class="frame pair" id="progetto"><div><p class="hm-tag">Il tuo progetto</p><h2>Quando vuoi <em>riempire le camere?</em></h2><p>Partiamo dalle camere che hai ancora libere per valutare insieme quanto conviene investire in pubblicità.</p></div>
 <form id="hotel-brief" action="https://wa.me/393520479947" method="get" target="_blank" rel="noopener">
 <label>Nome dell’hotel e località<input required name="hotel" maxlength="110" placeholder="Es. Hotel Monte, Bormio"></label>
 <label>Periodo da promuovere<input required name="periodo" maxlength="100" placeholder="Es. Da lunedì a giovedì, a marzo"></label>
-<label>Cosa vuoi proporre?<input required name="offerta" maxlength="180" placeholder="Es. Due notti con ingresso alla spa"></label>
-<button type="submit">Parliamo della tua prima puntata <span>↗</span></button>
+<label>Quante camere hai ancora libere?<input required name="camere" maxlength="180" placeholder="Es. 5 doppie a notte"></label>
+<button type="submit">Continua su WhatsApp <span>↗</span></button>
 <small>Si aprirà WhatsApp con il messaggio pronto. Decidi tu se inviarlo. <a href="/privacy">Privacy</a></small>
 </form></section>
 </main><footer class="frame"><a class="brand" href="/"><img src="/images/cima-logo.png" alt="Studio Cima" loading="lazy"></a><a href="/hotel-resort/">Hotel e Resort</a><a href="/privacy">Privacy</a><a href="/cookie-policy">Cookie</a></footer>
@@ -96,9 +96,9 @@ document.getElementById('hotel-brief').addEventListener('submit', event => {
    field.value = field.value.trim();
    if (!field.reportValidity()) return;
  }
- const [hotel, period, offer] = fields.map(field => field.value);
+ const [hotel, period, rooms] = fields.map(field => field.value);
  const url = new URL(form.action);
- url.searchParams.set('text', 'Ciao Studio Cima, vorrei parlare della prima puntata per '+hotel+'.\nPeriodo: '+period+'\nProposta: '+offer);
+ url.searchParams.set('text', 'Ciao Studio Cima, vorrei valutare una campagna per '+hotel+'.\nPeriodo: '+period+'\nCamere disponibili: '+rooms);
  window.open(url.href, '_blank', 'noopener,noreferrer');
 });
 </script></body></html>

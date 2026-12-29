@@ -94,3 +94,58 @@ html:has(.pannello[open]) { overflow:hidden }
   .pannello h2 { margin-bottom:12px }
   #hotel-brief { margin-top:18px; gap:14px }
 }
+
+/* Ritorno delle campagne */
+.apri-roi {
+  margin-top:1.55em;
+  display:inline-flex;
+  align-items:center;
+  gap:1em;
+  padding-block:.45em;
+  border-bottom:1px solid #85601e;
+  letter-spacing:-.03em;
+  font-size:clamp(16px,1.34vw,23px);
+  font-weight:580;
+}
+.apri-roi::after { content:'↗'; color:#85601e }
+.apri-roi:hover { color:#85601e }
+#roi { width:min(660px,100% - 24px) }
+.roi-campi { margin:24px 0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px 28px }
+.roi-campi label { display:flex; flex-direction:column; justify-content:space-between; gap:5px; font-size:14px; font-weight:580 }
+.roi-campi span { display:flex; align-items:center; gap:6px; border-bottom:1px solid #aaa79f; color:var(--oro) }
+.roi-campi input {
+  font:500 19px/1.3 Inter,Arial,sans-serif;
+  letter-spacing:-.03em;
+  border:0;
+  border-radius:0;
+  padding:7px 0;
+  width:100%;
+  min-width:0;
+  color:#121210;
+  background:#fff;
+}
+.roi-campi input:focus-visible { outline:none }
+.roi-campi span:focus-within { border-color:var(--oro); box-shadow:0 1px var(--oro) }
+.roi-campi span:has([aria-invalid]) { border-color:#932f26 }
+#roi-errore { color:#932f26; font-size:14px }
+#roi-istruzione { font-size:14px; color:#545450 }
+#roi-risultato dl { background:#151512; color:white; padding:16px 21px }
+#roi-risultato dl>div { display:flex; justify-content:space-between; align-items:baseline; gap:16px; font-size:14px }
+#roi-risultato dl>div+div { margin-top:7px }
+#roi-risultato dd { text-align:right; font-size:18px; font-weight:580; letter-spacing:-.04em }
+#roi-risultato dl>div:first-child { padding-bottom:10px; margin-bottom:10px; border-bottom:1px solid #ffffff40 }
+#roi-risultato dl>div:first-child dd { font-size:clamp(24px,4vw,36px); color:#deb96d; line-height:1.2 }
+.roi-azioni { display:flex; justify-content:space-between; align-items:center; gap:15px; color:#545450; font-size:14px; margin:6px 0 12px }
+.roi-azioni button { padding:9px 0; background:none; border:none; font:inherit; cursor:pointer; color:var(--oro); text-decoration:underline; text-underline-offset:.2em }
+.roi-azioni small { font-size:12px; text-align:right }
+#roi details { border-top:1px solid #dedbd5; padding-top:14px; font-size:14px }
+#roi summary { cursor:pointer; font-weight:600 }
+@media(max-width:540px) {
+  .roi-campi { margin:18px 0; gap:15px }
+  .roi-campi label { font-size:13px; line-height:1.28 }
+  #roi-risultato dl { padding:15px }
+  #roi-risultato dl>div { font-size:13px; gap:8px; align-items:center }
+  #roi-risultato dt { flex:1 1 57% }
+  #roi-risultato dd { max-width:55%; font-size:16px }
+  #roi-risultato dl>div:first-child dd { font-size:21px }
+}
