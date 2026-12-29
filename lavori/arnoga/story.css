@@ -8,7 +8,7 @@
 }
 :root {
   --ink: #121210;
-  --paper: #fcfbf8;
+  --paper: #fff;
   --accent: #deb96d;
   --light: #fff;
   --rule: #1212103a;
@@ -144,7 +144,7 @@ output { display: block; overflow-wrap: anywhere }
 .domande details[open] i::before { content: '−' }
 .domande details p { font-size: clamp(16px, 1.2vw, 23px); padding: 0 48px 23px 0; max-width: 64ch }
 .domande a, .legali a, #cookie-banner a { text-decoration: underline; text-underline-offset: .21em }
-#parliamone { background: #f4f2ec; padding-block: var(--space); outline: 0 }
+#parliamone { background: var(--paper); padding-block: var(--space); outline: 0 }
 #parliamone .container-page { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); align-items: start; gap: 0 8% }
 #parliamone .ar-kicker { grid-column: 1/-1 }
 #parliamone h2 { grid-row: 2/5; font-size: clamp(48px, 5.85vw, 125px); text-wrap: balance }
