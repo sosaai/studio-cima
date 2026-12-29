@@ -2,13 +2,26 @@
   "buildCommand": "node build.cjs",
   "outputDirectory": "dist",
   "redirects": [
+    { "source": "/lavori.html", "destination": "/lavori/arnoga/", "permanent": false },
+    { "source": "/lavori/index", "destination": "/lavori/arnoga/", "permanent": false },
     { "source": "/lavori", "destination": "/lavori/arnoga/", "permanent": false },
     { "source": "/lavori/", "destination": "/lavori/arnoga/", "permanent": false },
     { "source": "/lavori/index.html", "destination": "/lavori/arnoga/", "permanent": false },
+    { "source": "/privacy/", "destination": "/#privacy", "permanent": false },
+    { "source": "/privacy.html", "destination": "/#privacy", "permanent": false },
     { "source": "/privacy/:path*", "destination": "/#privacy", "permanent": false },
+    { "source": "/cookie-policy/", "destination": "/#cookie-policy", "permanent": false },
+    { "source": "/cookie-policy.html", "destination": "/#cookie-policy", "permanent": false },
     { "source": "/cookie-policy/:path*", "destination": "/#cookie-policy", "permanent": false },
+    { "source": "/note-legali/", "destination": "/#note-legali", "permanent": false },
+    { "source": "/note-legali.html", "destination": "/#note-legali", "permanent": false },
     { "source": "/note-legali/:path*", "destination": "/#note-legali", "permanent": false },
+    { "source": "/:form(hotel-resort|voglio-informazioni|contatti)/", "destination": "/#progetto", "permanent": false },
+    { "source": "/:form(hotel-resort|voglio-informazioni|contatti).html", "destination": "/#progetto", "permanent": false },
     { "source": "/:form(hotel-resort|voglio-informazioni|contatti)/:path*", "destination": "/#progetto", "permanent": false },
+    { "source": "/blog/:slug/", "destination": "/", "permanent": false },
+    { "source": "/:page(blog|chi-siamo|faq|processo|recensioni|zone-servite|marketing-[a-z0-9-]+)/", "destination": "/", "permanent": false },
+    { "source": "/:page(blog|chi-siamo|faq|processo|recensioni|zone-servite|marketing-[a-z0-9-]+).html", "destination": "/", "permanent": false },
     { "source": "/:page(blog|chi-siamo|faq|processo|recensioni|zone-servite|marketing-[a-z0-9-]+)/:path*", "destination": "/", "permanent": false }
   ]
 }
