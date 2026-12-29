@@ -46,9 +46,9 @@ em { font-style: normal }
 .testata .container-page { display: flex; align-items: center; justify-content: space-between; height: var(--head) }
 .marchio { display: block; width: clamp(116px, 11vw, 221px); aspect-ratio: 2; overflow: hidden }
 .marchio img { height: 100%; object-fit: cover; object-position: center 52% }
-.testata a { font-size: clamp(15px, 1.14vw, 23px); color: var(--ink); background: none; padding: .62em 0; border-bottom: 1px solid; letter-spacing: -.04em; font-weight: 550; gap: .9em }
-.testata a::after { content: '↓'; font-size: 1.1em }
-.testata a:hover { background: none; border-width: 2px }
+.testata a.btn-primary { font-size: clamp(15px, 1.14vw, 23px); color: var(--ink); background: none; padding: .62em 0; border-bottom: 1px solid; letter-spacing: -.04em; font-weight: 550; gap: .9em }
+.testata a.btn-primary::after { content: '↓'; font-size: 1.1em }
+.testata a.btn-primary:hover { background: none; border-width: 2px }
 
 /* Fotografia e didascalia a tre colonne */
 .apertura { background: white; padding-block: 1.2vw clamp(35px, 4.3vw, 88px) }
@@ -222,7 +222,7 @@ footer { background: white; border-top: 1px solid var(--rule); padding: 22px max
   .traccia i { transition: width .22s }
 }
 
-.testata a{border-bottom-color:#85601e}
+.testata a.btn-primary{border-bottom-color:#85601e}
 .apertura .ar-kicker{color:#85601e}
 #parliamone a.btn-primary,.apertura .btn-primary{color:var(--ink);background:var(--accent)}
 #parliamone a.btn-primary:hover,.apertura .btn-primary:hover{color:var(--accent);background:var(--ink)}

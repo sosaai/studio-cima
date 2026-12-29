@@ -1,0 +1,14 @@
+{
+  "buildCommand": "node build.cjs",
+  "outputDirectory": "dist",
+  "redirects": [
+    { "source": "/lavori", "destination": "/lavori/arnoga/", "permanent": false },
+    { "source": "/lavori/", "destination": "/lavori/arnoga/", "permanent": false },
+    { "source": "/lavori/index.html", "destination": "/lavori/arnoga/", "permanent": false },
+    { "source": "/privacy/:path*", "destination": "/#privacy", "permanent": false },
+    { "source": "/cookie-policy/:path*", "destination": "/#cookie-policy", "permanent": false },
+    { "source": "/note-legali/:path*", "destination": "/#note-legali", "permanent": false },
+    { "source": "/:form(hotel-resort|voglio-informazioni|contatti)/:path*", "destination": "/#progetto", "permanent": false },
+    { "source": "/:page(blog|chi-siamo|faq|processo|recensioni|zone-servite|marketing-[a-z0-9-]+)/:path*", "destination": "/", "permanent": false }
+  ]
+}

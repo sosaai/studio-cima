@@ -26,15 +26,17 @@
 <link href="/favicon.ico" rel="icon" sizes="any"/>
 <link href="/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="https://studio-cima.it/lavori/arnoga" rel="canonical"/>
-<meta property="og:url" content="https://studio-cima.it/lavori/arnoga">
+<link href="https://studio-cima.it/lavori/arnoga/" rel="canonical"/>
+<meta property="og:url" content="https://studio-cima.it/lavori/arnoga/">
 <link rel="preload" href="/_next/static/media/e4af272ccee01ff0-s.p.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/lavori/arnoga/story.css?v=vetta">
+<link rel="stylesheet" href="/lavori/arnoga/story.css?v=arnoga">
+<link rel="stylesheet" href="/pannelli.css">
+<script defer src="/pannelli.js"></script>
 </head>
 <body>
 <header class="testata">
  <div class="container-page">
-  <span class="marchio"><img src="/images/cima-logo.png" alt="Studio Cima" width="1133" height="1173"></span>
+  <a class="marchio" href="/" aria-label="Studio Cima · Home"><img src="/images/cima-logo.png" alt="Studio Cima" width="1133" height="1173"></a>
   <a class="btn-primary" href="#parliamone">Parliamone</a>
  </div>
 </header>
@@ -151,7 +153,7 @@
   </div>
  </section>
 </main>
-<footer><span class="marchio"><img src="/images/cima-logo.png" alt="Studio Cima" width="1133" height="1173"></span><span>© 2026 Studio Cima</span><span class="legali"><a href="/privacy">Privacy</a><a href="/cookie-policy">Cookie Policy</a><a href="/note-legali">Note legali</a></span><span>Sondrio, Valtellina</span></footer>
+<footer><a class="marchio" href="/" aria-label="Studio Cima · Home"><img src="/images/cima-logo.png" alt="Studio Cima" width="1133" height="1173"></a><span>© 2026 Studio Cima</span><span class="legali"><a href="#privacy">Privacy</a><a href="#cookie-policy">Cookie Policy</a><a href="#note-legali">Note legali</a></span><span>Sondrio, Valtellina</span></footer>
 <script>;(() => {
  const byId=id=>document.getElementById(id);
  function apriSezione(){
@@ -213,7 +215,8 @@
 
 })();
 </script>
-<div aria-label="Preferenze cookie" id="cookie-banner" role="region" style="display:none"><p class="font-sans">Usiamo cookie tecnici necessari al funzionamento del sito e, solo con il tuo consenso, strumenti di misurazione per migliorarlo. Dettagli nella <a href="/cookie-policy">Cookie Policy</a>.</p><div><button class="btn-primary" onclick="cimaCookie('accepted')" type="button">Accetta</button><button onclick="cimaCookie('rejected')" type="button">Rifiuta</button><a href="/privacy">Privacy Policy</a></div></div>
+<div aria-label="Preferenze cookie" id="cookie-banner" role="region" style="display:none"><p class="font-sans">Usiamo cookie tecnici necessari al funzionamento del sito e, solo con il tuo consenso, strumenti di misurazione per migliorarlo. Dettagli nella <a href="#cookie-policy">Cookie Policy</a>.</p><div><button class="btn-primary" onclick="cimaCookie('accepted')" type="button">Accetta</button><button onclick="cimaCookie('rejected')" type="button">Rifiuta</button><a href="#privacy">Privacy Policy</a></div></div>
 <script>function cimaCookie(v){try{localStorage.setItem('cima_cookie_consent',v)}catch(e){}var b=document.getElementById('cookie-banner');if(b)b.style.display='none'}(function(){var show=true;try{if(localStorage.getItem('cima_cookie_consent'))show=false}catch(e){}if(show){var b=document.getElementById('cookie-banner');if(b)b.style.display='block'}})();</script>
+<!-- pannelli -->
 </body>
 </html>

@@ -11,7 +11,7 @@
     ? [...document.querySelectorAll('main a[href], .site-head a[href]')].filter(a => a.href === target)
     : [];
   function showSticky() {
-    if (!mobile.matches || !menu.hidden || consent?.offsetHeight) return false;
+    if (!mobile.matches || (menu && !menu.hidden) || consent?.offsetHeight) return false;
     if (primary ? primary.getBoundingClientRect().bottom > 0 : scrollY <= 45) return false;
     return !inlineLinks.some(link => {
       const rect = link.getBoundingClientRect();
@@ -27,14 +27,16 @@
   function sync() {
     if (cta) cta.toggleAttribute('data-active', showSticky());
   }
-  toggle.addEventListener('click', () => setMenu(menu.hidden));
-  document.addEventListener('click', event => {
-    if (!menu.hidden && !toggle.contains(event.target)) setMenu(false);
-  });
-  document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && !menu.hidden) {setMenu(false); toggle.focus();}
-  });
-  mobile.addEventListener('change', () => setMenu(false));
+  if (toggle && menu) {
+    toggle.addEventListener('click', () => setMenu(menu.hidden));
+    document.addEventListener('click', event => {
+      if (!menu.hidden && !toggle.contains(event.target)) setMenu(false);
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && !menu.hidden) {setMenu(false); toggle.focus();}
+    });
+    mobile.addEventListener('change', () => setMenu(false));
+  }
   if (cta) {
     window.addEventListener('scroll', sync, {passive:true});
     window.addEventListener('resize', sync);

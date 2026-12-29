@@ -6,16 +6,18 @@ Sito di **Studio Cima**, agenzia di marketing per ristoranti e attività ricetti
 
 ## Com'è fatto
 
-Sito **statico** (HTML / CSS / JS) — nessun build necessario. Circa 30 pagine: home, chi siamo, servizi, blog, contatti e le landing SEO locali (`marketing-ristoranti-*`).
+Il sito pubblico comprende la home e il caso studio Arnoga. Le altre pagine rimangono nel repository. La build inserisce nella home il modulo di candidatura di Hotel e Resort e integra le informative in entrambe le pagine.
 
 ## Sviluppo in locale
 
-Serve i file con un qualsiasi server statico, ad esempio:
+Genera il sito statico con Node.js e servi solo la cartella di pubblicazione.
 
 ```bash
-python3 -m http.server 4555
-# poi apri http://localhost:4555
+node build.cjs
+python3 -m http.server 4555 --bind 127.0.0.1 --directory dist
 ```
+
+Dopo le modifiche riesegui la build. Vercel applica i reindirizzamenti dei vecchi URL definiti in `vercel.json`.
 
 ## Come si pubblica (deploy)
 
