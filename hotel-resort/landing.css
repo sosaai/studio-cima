@@ -1,60 +1,279 @@
-.hotel{font:400 18px/1.55 var(--font-sans),sans-serif;background:#141612;color:#f8f6ee}
-.hotel .frame{width:min(88%,1180px);margin:auto}
-.hotel h1,.hotel h2{font:300 clamp(44px,4.8vw,74px)/1.02 var(--font-serif),Georgia,serif;letter-spacing:-.045em;text-wrap:balance}
-.hotel h1{font-size:clamp(60px,6.65vw,105px);max-width:15ch}
-.hotel h1 em,.hotel h2 em{display:block;color:#ebd2a1}
-.lead{isolation:isolate;position:relative;background:#141612}
-.hero-photo,.lead:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 46%;z-index:-2}
-.lead:after{content:'';z-index:-1;background:linear-gradient(90deg,#090d09de,#090c0966 50%,transparent 86%),linear-gradient(0deg,#090a07bb,transparent 58%)}
-.lead .frame{min-height:clamp(640px,85svh,950px);display:flex;flex-direction:column;justify-content:space-between;align-items:start;gap:50px;padding:32px 0}
-.logo img{width:110px;filter:brightness(0) invert(1)}
-.pitch p:last-child{max-width:44ch;font-size:clamp(18px,1.45vw,22px);margin-top:26px;text-wrap:pretty}
-.jump{font-size:15px;border-bottom:1px solid #fff9;padding-bottom:5px}
-.hotel .pair,.example{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center;padding-block:clamp(66px,8vw,122px)}
-.hotel .pair p:not(.hm-tag),.bodycopy>p:not(.hm-tag){color:#dddcd4;text-wrap:pretty}
-.bodycopy p+p,.hotel h2+p{margin-top:20px}
-.hotel .example{padding-top:0;grid-template-columns:1.15fr 1fr;border-bottom:1px solid #ffffff33}
-.visual video{width:100%;aspect-ratio:16/9;border-radius:16px;background:black}
-.visual p{font-size:13px;color:#c4c0b9;margin-top:12px}
-.textlink{display:inline-block;margin-top:22px;color:#edd09b;font-size:16px;border-bottom:1px solid #edd09b80;padding-bottom:4px}
-.hotel .hm-proof h2 em{display:inline}
-.photo-pair{display:grid;grid-template-columns:1.2fr 1fr;gap:14px;align-items:center}
-.photo-pair img{border-radius:14px;width:100%;object-fit:cover}
-.photo-pair img:first-child{aspect-ratio:3/4}
-.voucher blockquote{margin:24px 0 0;border-left:2px solid #d8b478;padding-left:22px;font:italic 300 clamp(23px,2.1vw,33px)/1.28 var(--font-serif),Georgia,serif;color:#f2deb6}
-.adapt{padding:clamp(56px,7vw,105px) 0;background:#f5f0e5;color:#201d18}
-.hotel .adapt .hm-tag,.adapt h2 em{color:#755222}
-.adapt ol{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;margin-top:50px;counter-reset:step}
-.adapt li{border-top:1px solid #46321855;padding-top:22px;counter-increment:step}
-.adapt li:before{content:counter(step,decimal-leading-zero);display:block;font:italic 36px var(--font-serif),Georgia,serif;color:#805e29;margin-bottom:25px}
-.adapt li p{margin-top:12px;font-size:16px}
-.hotel form{display:grid;gap:20px}
-.hotel label{font-size:15px}
-.hotel input{display:block;width:100%;border:1px solid #ffffff50;background:#ffffff06;padding:14px;border-radius:9px;font-size:16px;margin-top:7px;color:white}
-.hotel input::placeholder{color:#bbb8ae}
-.hotel button{background:#e8c98c;color:#151511;font-weight:650;font-size:16px;border-radius:50px;padding:16px 18px}
-.hotel button:hover{background:#ffe5b4}
-.hotel small{font-size:13px;color:#c4c0b9}
-.hotel small a{text-decoration:underline}
-.hotel footer{display:flex;padding:30px 0;border-top:1px solid #fff3;gap:20px;font-size:14px}
-.hotel footer a:first-child{margin-right:auto}
-@media(max-width:850px){
-.hotel{font-size:17px}
-.hotel .pair,.hotel .example,.adapt ol{grid-template-columns:1fr;gap:30px}
-.hotel h1{font-size:clamp(42px,10.8vw,67px)}
-.hotel h2{font-size:clamp(37px,8.5vw,56px)}
-.lead .frame{padding:22px 0 34px;gap:32px;min-height:0}
-.pitch{margin-top:clamp(160px,42vw,295px)}
-.hero-photo{height:65%;object-position:52% center}
-.lead:after{background:linear-gradient(0deg,#141612 35%,#141612a8 62%,transparent 83%,#14161291)}
-.logo img{width:85px}
-.adapt li:before{margin-bottom:12px}
-.hotel .example .visual{order:2}
-.hotel .hm-tag{font-size:11px}
+/* Studio Cima — Hotel e Resort */
+.hotel {
+  --hotel-rule: 1px solid color-mix(in srgb, currentColor 32%, transparent);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--body);
 }
-@media(min-width:851px){
- .hero-photo{left:auto;width:64%;object-position:30% center;mask-image:linear-gradient(90deg,transparent,#000 38%)}
- .lead:after{background:linear-gradient(90deg,#0e130eb3,transparent 70%),linear-gradient(0deg,#090a07a6,transparent 50%)}
- .hotel h1{font-size:clamp(54px,5.6vw,89px);max-width:12ch}
- .pitch p:last-child{max-width:min(42ch,43vw)}
+.hotel .frame {
+  width: var(--column);
+  margin-inline: auto;
 }
+.hotel main {
+  font-size: clamp(17px, 1.35vw, 24px);
+  line-height: 1.42;
+  letter-spacing: -.024em;
+  font-weight: 450;
+}
+.hotel main p { line-height: inherit; text-wrap: pretty; }
+.hotel main h1, .hotel main h2 {
+  font: 565 clamp(40px, 4.65vw, 102px)/1 var(--display);
+  text-wrap: balance;
+  letter-spacing: -.063em;
+}
+.hotel main em { font-style: normal; }
+.hotel main .hm-tag {
+  margin-bottom: clamp(21px, 2vw, 42px);
+  font-size: clamp(12px, .94vw, 20px);
+  line-height: 1.26;
+  letter-spacing: -.005em;
+  font-weight: 560;
+  text-transform: uppercase;
+}
+.hotel .lead {
+  background: var(--paper);
+  padding-block: 1.2vw 3.25vw;
+}
+.hotel .hotel-type {
+  position: relative;
+  height: clamp(242px, 28vw, 665px);
+}
+.hotel-type svg { display: block; width: 100%; height: 100%; }
+/* The balcony portrait forms the O in HOTEL. The viewBox spans 1440 units. */
+.hotel .hero-photo {
+  position: absolute;
+  top: 0;
+  left: 21.32%;
+  width: 25.56%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 31% 50%;
+}
+.hotel .lead .frame:last-child {
+  display: grid;
+  grid-template-columns: 16% 50% 24%;
+  column-gap: 5%;
+  margin-top: clamp(32px, 3.4vw, 88px);
+  align-items: start;
+}
+.hotel .lead .hm-tag {
+  font-size: clamp(14px, 1.13vw, 23px);
+  letter-spacing: -.032em;
+  font-weight: 540;
+  line-height: 1.18;
+  text-transform: none;
+  padding-top: .32em;
+  margin-bottom: 0;
+}
+.hotel .lead h1 {
+  font-size: clamp(39px, 4.66vw, 108px);
+  letter-spacing: -.066em;
+  font-weight: 555;
+  grid-row: 1 / 3;
+  grid-column: 2;
+}
+.hotel .lead p:last-of-type {
+  margin-top: .2em;
+  font-size: clamp(16px, 1.43vw, 32px);
+  line-height: 1.18;
+  font-weight: 510;
+  letter-spacing: -.035em;
+}
+.hotel .jump, .hotel form button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1em 1.2em;
+  color: var(--ink);
+  background: var(--gold);
+  font-size: clamp(14px, 1.31vw, 26px);
+  font-weight: 500;
+  letter-spacing: -.025em;
+  line-height: 1.15;
+  transition: background-color .18s, color .18s;
+}
+.hotel .jump { grid-column: 3; align-self: end; margin-top: 1.65vw; }
+.hotel .jump:hover { background: var(--ink); color: var(--gold); }
+.hotel .pair, .hotel .example {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7%;
+  align-items: center;
+  padding-block: var(--space);
+}
+.hotel .opening {
+  background: var(--ink);
+  color: var(--paper);
+  width: 100%;
+  padding-inline: max(var(--gut), (100% - var(--max)) / 2);
+}
+.hotel .opening .hm-tag { color: var(--gold); }
+.hotel .opening p + p { margin-top: 1.2em; }
+.hotel .example { grid-template-columns: 1.32fr 1fr; }
+.hotel .visual video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000;
+}
+.hotel .visual p {
+  margin-top: 12px;
+  font-size: clamp(13px, 1.05vw, 18px);
+  letter-spacing: -.015em;
+}
+.hotel .example h2 em { display: block; }
+.hotel h2 + p { margin-top: clamp(20px, 1.75vw, 36px); max-width: 40ch; }
+.hotel .textlink {
+  display: inline-block;
+  margin-top: clamp(21px, 2vw, 40px);
+  padding-block: .4em;
+  font-size: clamp(15px, 1.19vw, 23px);
+  font-weight: 560;
+  line-height: 1.3;
+  border-bottom: 1px solid;
+}
+.hotel .textlink:hover { border-bottom-color: var(--paper); }
+.hotel .photo-pair {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: clamp(8px, 1.2vw, 22px);
+  align-items: stretch;
+}
+.hotel .photo-pair img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hotel .photo-pair img:first-child { aspect-ratio: 3/4; object-position: 18% 50%; }
+.hotel .photo-pair img:last-child { aspect-ratio: 9/16; }
+.hotel .voucher blockquote {
+  border-top: var(--hotel-rule);
+  padding-top: clamp(19px, 1.75vw, 41px);
+  margin-top: clamp(24px, 2.45vw, 56px);
+  font: 540 clamp(25px, 2.6vw, 50px)/1.07 var(--display);
+  letter-spacing: -.05em;
+  text-wrap: pretty;
+}
+.hotel .adapt { background: var(--paper); padding-block: var(--space); }
+.hotel .adapt h2 { font-size: clamp(45px, 6.15vw, 130px); max-width: 13em; }
+.hotel .adapt ol {
+  margin-top: clamp(40px, 5vw, 95px);
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3%;
+  counter-reset: step;
+}
+.hotel .adapt li { counter-increment: step; }
+.hotel .adapt li::before {
+  content: counter(step, decimal-leading-zero);
+  display: block;
+  margin-bottom: clamp(18px, 1.5vw, 39px);
+  padding-bottom: .23em;
+  border-bottom: var(--hotel-rule);
+  font: 800 clamp(42px, 5vw, 97px)/1 var(--display);
+  letter-spacing: -.085em;
+}
+.hotel .adapt b {
+  display: block;
+  font-size: clamp(22px, 2.1vw, 46px);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -.05em;
+}
+.hotel .adapt li p { font-size: clamp(16px, 1.16vw, 23px); margin-top: 14px; }
+.hotel #progetto { align-items: start; scroll-margin-top: 1rem; }
+.hotel form { display: grid; gap: clamp(20px, 1.75vw, 40px); }
+.hotel form label { font-size: clamp(15px, 1.12vw, 23px); font-weight: 570; }
+.hotel form input {
+  display: block;
+  appearance: none;
+  width: 100%;
+  min-width: 0;
+  padding: .8em 0;
+  margin-top: 2px;
+  font: 440 clamp(16px, 1.4vw, 30px)/1.3 var(--body);
+  letter-spacing: -.02em;
+  border: none;
+  border-radius: 0;
+  border-bottom: 1px solid;
+  color: var(--ink);
+  background: transparent;
+}
+.hotel form input::placeholder { color: #6b635f; }
+.hotel form input:focus-visible { outline: 2px solid var(--ochre); outline-offset: 3px; }
+.hotel form button { gap: .75em; text-align: left; }
+.hotel form button:hover { color: var(--ink); background: var(--paper); }
+.hotel form small { font-size: clamp(14px, 1.06vw, 19px); letter-spacing: -.012em; }
+.hotel form small a { text-decoration: underline; text-underline-offset: .15em; }
+.hotel footer.frame {
+  width: 100%;
+  display: flex;
+  background: var(--paper);
+  color: var(--ink);
+  justify-content: space-between;
+  align-items: center;
+  padding-block: clamp(32px, 3.7vw, 93px);
+  padding-inline: max(var(--gut), (100% - var(--max)) / 2);
+  gap: 3vw;
+  font-weight: 520;
+  font-size: clamp(14px, 1.14vw, 24px);
+  letter-spacing: -.03em;
+}
+.hotel footer.frame .brand {
+  margin-right: auto;
+  position: relative;
+  display: block;
+  width: clamp(112px, 10.15vw, 183px);
+  aspect-ratio: 2;
+  overflow: hidden;
+}
+.hotel footer.frame .brand img {
+  position: absolute;
+  width: 100%;
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -51%);
+}
+.hotel footer.frame a:not(.brand):hover { text-decoration: underline; text-underline-offset: .24em; }
+@media (max-width: 1100px) and (min-width: 801px) {
+  .hotel .lead .frame:last-child { grid-template-columns: 16% 50% 26%; column-gap: 4%; }
+  .hotel .pair, .hotel .example { gap: 4.5%; }
+  .hotel .example { grid-template-columns: 1.13fr 1fr; }
+}
+@media (max-width: 800px) {
+  .hotel .lead { padding-block: 3.1vw 42px; }
+  .hotel .hotel-type { height: 38vw; }
+  .hotel .lead .frame:last-child, .hotel .pair, .hotel .example, .hotel .adapt ol {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 26px;
+  }
+  .hotel .lead .frame:last-child { margin-top: 28px; gap: 0; }
+  .hotel .lead .hm-tag { font-size: 14px; padding-top: 0; margin-bottom: 0; }
+  .hotel .lead h1 { font-size: clamp(35px, 10.17vw, 72px); margin: 20px 0 23px; }
+  .hotel .lead p:last-of-type { font-size: clamp(17px, 4.5vw, 25px); max-width: 33ch; }
+  .hotel .jump { padding: 17px 18px; font-size: 17px; margin-top: 24px; align-self: stretch; }
+  .hotel main h2 { font-size: clamp(34px, 8.7vw, 56px); }
+  .hotel main .hm-tag:not(.lead *) { margin-bottom: 18px; font-size: 12px; }
+  .hotel .example h2 em { display: inline; }
+  .hotel .adapt ol { gap: 37px; }
+  .hotel .adapt li::before { margin-bottom: 14px; }
+  .hotel .adapt b { font-size: clamp(24px, 6vw, 34px); }
+  .hotel .photo-pair { margin-top: 8px; }
+  .hotel .visual p { margin-top: 10px; }
+  .hotel form button { font-size: 16px; }
+  .hotel footer.frame { gap: 18px; flex-wrap: wrap; }
+  .hotel footer.frame .brand { width: 98px; }
+}
+@media (max-width: 480px) {
+  .hotel footer.frame { display: grid; grid-template-columns: repeat(3, auto); }
+  .hotel footer.frame .brand { grid-column: 1 / -1; }
+}
+
+.hotel .hm-tag{color:var(--ochre)}
+.hotel form button.btn-primary{background:var(--gold);color:var(--ink)}
+.hotel form button.btn-primary:hover{background:var(--ink);color:var(--gold)}
+.hotel footer.frame{border-top:1px solid var(--gold)}
