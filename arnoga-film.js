@@ -1,6 +1,6 @@
 /* Anteprima silenziosa della docuserie in home. */
 (() => {
-  const panel = document.querySelector('.home-arnoga');
+  const panel = document.querySelector('.home-arnoga .film');
   if (!panel) return;
   const film = panel.querySelector('video');
   const toggle = panel.querySelector('.film-toggle');
