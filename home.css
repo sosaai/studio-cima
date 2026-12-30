@@ -13,8 +13,8 @@
 body.home { background:white; color:var(--color-ink); line-height:1.55 }
 ::selection { color:#fff; background:#755321 }
 a:focus-visible,button:focus-visible,summary:focus-visible { outline:2px solid currentColor; outline-offset:4px }
-.font-serif,.ar-results :is(h2,h3),.step h3 { font-family:var(--font-serif); font-weight:400; letter-spacing:-.012em; text-wrap:balance }
-.home h2 { font-size:clamp(39px,3.55vw + 1rem,64px); line-height:1.045 }
+.home :where(h1,h2,h3) { font-family:var(--font-sans); font-weight:480; letter-spacing:-.045em; text-wrap:balance }
+.home h2 { font-size:clamp(33px,3vw + 1rem,54px); line-height:1.09 }
 .home p { text-wrap:pretty }
 .home .hero-pre,.home .claim h1+p { text-wrap:balance }
 .eyebrow,.canali .sec-head>p:first-child { font-size:12px; font-weight:520; line-height:1.55; letter-spacing:.16em; color:var(--bronzo); text-transform:uppercase }
@@ -30,10 +30,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible { outline:2px solid c
 .camera,.cover::before { position:absolute; inset:0; width:100%; height:100% }
 .camera { z-index:-2; object-fit:cover; object-position:50% 50% }
 .cover::before { content:""; z-index:-1; background:linear-gradient(180deg,rgba(14,14,14,.67),rgba(14,14,14,.54) 50%,rgba(14,14,14,.71)) }
-.claim { max-width:880px; margin:auto; padding-bottom:clamp(0px,3.8vh,38px) }
+.claim { max-width:940px; margin:auto; padding-bottom:clamp(0px,3.8vh,38px) }
 .hero-pre { margin:auto; color:#eed39c; font-size:13px; letter-spacing:.195em; text-transform:uppercase }
-.hero-h1 { font-size:clamp(56px,6.45vw,90px); letter-spacing:-.013em; line-height:1.005; margin-top:26px }
-.hero-h1 span { display:block; color:#f6ead7; font-style:italic }
+.hero-h1 { font-size:clamp(45px,5.15vw,72px); letter-spacing:-.055em; line-height:1.07; margin-top:26px }
+.hero-h1 span { display:block; color:#f6ead7; font-size:1.22em; line-height:1.08 }
 .claim h1+p { max-width:50ch; font-size:18px; line-height:1.58; margin:28px auto 0; color:#fff }
 .claim>div { margin-top:36px }
 .cover .btn-primary-lg:focus-visible { outline-color:white }
@@ -49,8 +49,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible { outline:2px solid c
 .film-toggle[data-playing] .play,.film-toggle:not([data-playing]) .pause,.film:not(:fullscreen) .shrink,.film:fullscreen .expand,[hidden] { display:none!important }
 .film:fullscreen { background:#000; border-radius:0 }
 .film:fullscreen video { object-fit:contain }
-.film-caption h2 { font-size:clamp(54px,5.1vw,80px); line-height:1; letter-spacing:-.01em; margin:22px 0 }
-.film-caption em { display:block; font-size:.62em; margin-top:.15em; line-height:1.13 }
+.film-caption h2 { font-size:clamp(48px,4.6vw,74px); line-height:1.04; margin:22px 0 }
+.film-caption em { display:block; font-size:.71em; margin-top:.15em; line-height:1.13 }
 .film-summary p { color:#45433f; font-size:18px; line-height:1.62; max-width:44ch; margin-bottom:28px }
 
 /* Analisi e campagne */
@@ -70,11 +70,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible { outline:2px solid c
 .ar-results { text-align:center; padding-block:clamp(58px,6.8vw,108px); --linea:#ffffff30 }
 .ar-inner { width:min(100% - 112px,1060px); margin:auto }
 .ar-lead { max-width:800px; margin:auto }
-.ar-results h2 span,.rep-title span { font-style:italic; color:#ebd19a }
+.hero-h1 span,.ar-results h2 span,.rep-title span { font-style:italic; font-family:var(--font-italic); font-weight:400; letter-spacing:-.012em }
+.ar-results h2 span,.rep-title span { color:#ebd19a; font-size:1.16em }
 .ar-intro { font-size:clamp(16px,1.36vw,20px); line-height:1.58; color:#eeeae1; max-width:62ch; margin:22px auto 0 }
 .ar-figure { border-block:1px solid var(--linea); margin:40px auto; padding:32px 0 }
 .ar-figure mark,.ar-feature mark { color:inherit; background:none }
-.ar-stat { font-size:clamp(27px,2.7vw,46px); font-family:var(--font-serif); letter-spacing:-.012em; line-height:1.28 }
+.ar-stat { font-size:clamp(23px,2.3vw,40px); font-family:var(--font-sans); letter-spacing:-.04em; line-height:1.28 }
 .ar-count { color:#ebd19a }
 .ar-count strong { font-weight:400; font-size:1.45em }
 .ar-client { display:inline-block; font-size:.82em; margin-top:4px }
@@ -106,22 +107,22 @@ a:focus-visible,button:focus-visible,summary:focus-visible { outline:2px solid c
 .rep-table thead th { background:var(--gold); color:var(--nero); font-size:12px; letter-spacing:.115em; font-weight:620; text-transform:uppercase }
 .rep-table :is(th,td):not(:first-child) { text-align:center }
 .rep-table tbody tr { border-bottom:1px solid #ffffff25 }
-.rep-table tbody th { font:400 23px/1.22 var(--font-serif) }
+.rep-table tbody th { font:450 19px/1.3 var(--font-sans) }
 .rep-table tbody td { color:#d5d3cf }
 .rep-table tbody .rep-inc { font-weight:510; color:#efd39b; font-size:15px }
 .rep-inc svg { display:inline; margin-right:7px; vertical-align:-4px }
-.rep-table tfoot th { font:400 clamp(28px,2.65vw,41px)/1.23 var(--font-serif) }
+.rep-table tfoot th { font:400 clamp(23px,2.25vw,36px)/1.23 var(--font-sans) }
 .rep-table .rep-one { color:#eed29b; line-height:1.2 }
-.rep-one strong { font:400 clamp(33px,3vw,48px)/1.28 var(--font-serif); white-space:nowrap; margin:0 6px }
+.rep-one strong { font:400 clamp(30px,2.65vw,42px)/1.28 var(--font-sans); white-space:nowrap; margin:0 6px }
 .rep-one small { font-size:15px }
-.rep-end { text-wrap:balance; margin:32px auto 0; text-align:center; color:#ebe8e3; font:italic 400 clamp(22px,2vw,30px)/1.5 var(--font-serif) }
+.rep-end { text-wrap:balance; margin:32px auto 0; text-align:center; color:#ebe8e3; font:italic 400 clamp(22px,2vw,30px)/1.5 var(--font-italic) }
 
 /* Candidatura e fondatori */
 .steps-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(24px,3vw,54px); margin-top:52px }
 .step { text-align:center }
 .step-img { display:block; width:100%; aspect-ratio:3/2; object-fit:cover; overflow:hidden; border-radius:4px; margin:0 0 24px }
 .step-link img { height:100%; width:100%; object-fit:cover }
-.step-n { color:var(--bronzo); font:italic 400 36px/1.1 var(--font-serif) }
+.step-n { color:var(--bronzo); font:italic 400 36px/1.1 var(--font-italic) }
 .step h3 { font-size:clamp(25px,2.2vw,34px); line-height:1.2; margin-top:12px }
 .step p { margin:16px auto 0; max-width:41ch; font-size:16px; line-height:1.62; color:#44433f }
 .steps-cta { text-align:center; margin-top:50px }
@@ -142,7 +143,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible { outline:2px solid c
 .domande .sec-head p:empty { display:none }
 .domande summary::-webkit-details-marker { display:none }
 .domande summary { align-items:center }
-.domande summary h3 { line-height:1.3; font-size:clamp(24px,2vw,30px); text-wrap:pretty }
+.domande summary h3 { line-height:1.3; font-size:clamp(20px,1.65vw,26px); letter-spacing:-.032em; text-wrap:pretty }
 .domande summary span { color:var(--bronzo); margin:0 }
 .domande .sec-body p { max-width:70ch }
 .cta-only { padding:0 0 clamp(56px,6vw,96px) }
@@ -162,7 +163,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible { outline:2px solid c
   .ar-strip ul { grid-auto-columns:calc((100% - 36px)/4) }
   .bio-grid,.bio-grid--rev { gap:6%; grid-template-columns:1.15fr 1fr }
   .bio-grid--rev { grid-template-columns:1fr 1.15fr }
-  .bio-grid h2 { font-size:41px }
+  .bio-grid h2 { font-size:37px }
   .steps-grid { gap:20px }
   .step h3 { font-size:26px }
   .step p { font-size:15px }
@@ -176,8 +177,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible { outline:2px solid c
   .cover { min-height:78vh; min-height:78svh; padding:50px 0 }
   .cover .container-page { padding-inline:20px }
   .hero-pre { max-width:32em; font-size:clamp(10px,3.05vw,13px); letter-spacing:.17em; line-height:1.62 }
-  .hero-h1 { font-size:clamp(34px,10.6vw,57px); line-height:1.02; margin:24px auto 0; max-width:12em }
-  .hero-h1 span { font-size:.927em; line-height:1.13 }
+  .hero-h1 { font-size:clamp(29px,8.95vw,52px); line-height:1.09; margin:24px auto 0; max-width:12em }
+  .hero-h1 span { font-size:1.1em; line-height:1.16 }
   .claim h1+p { font-size:clamp(16px,4.4vw,19px); line-height:1.5; margin-top:24px }
   .claim>div { margin-top:28px }
   .home .btn-primary-lg { display:flex; width:100%; max-width:400px; margin:auto; padding:16px 15px; font-size:17px }
@@ -198,11 +199,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible { outline:2px solid c
   .rep-table thead th:nth-child(2) { width:30% }
   .rep-table thead th { font-size:clamp(10px,2.45vw,12px); letter-spacing:.025em; text-transform:none; line-height:1.38 }
   .rep-table th,.rep-table td { padding:14px 4px }
-  .rep-table tbody th { font-size:clamp(16px,4.35vw,22px); line-height:1.25 }
+  .rep-table tbody th { font-size:clamp(13px,3.75vw,18px); letter-spacing:-.035em; line-height:1.25 }
   .rep-table tbody .rep-inc { font-size:clamp(12px,3.1vw,15px) }
   .rep-cost { white-space:nowrap; letter-spacing:-.03em }
   .rep-inc svg { width:15px; margin-right:3px; vertical-align:-5px }
-  .rep-one strong { font-size:clamp(22px,6.2vw,32px); margin:0 }
+  .rep-one strong { font-size:clamp(18px,5.35vw,30px); letter-spacing:-.04em; margin:0 }
   .rep-one small { font-size:12px }
   .steps-grid { margin-top:36px; gap:46px }
   .step { max-width:460px; margin:auto }

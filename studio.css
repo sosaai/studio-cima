@@ -8,21 +8,20 @@
 }
 @font-face {
   font-family:"Instrument Serif";
-  font-style:normal;
-  font-weight:400;
-  font-display:swap;
-  src:url(/fonts/instrument-serif-normal.woff2) format("woff2");
-}
-@font-face {
-  font-family:"Instrument Serif";
   font-style:italic;
   font-weight:400;
   font-display:swap;
   src:url(/fonts/instrument-serif-italic.woff2) format("woff2");
 }
 :root {
-  --font-serif:"Instrument Serif",Georgia,serif;
+  --font-italic:"Instrument Serif",Georgia,serif;
   --font-sans:Inter,Arial,sans-serif;
+}
+em {
+  font-family:var(--font-italic);
+  font-weight:400;
+  font-style:italic;
+  letter-spacing:-.012em;
 }
 header .logo-studio {
   display:block;
