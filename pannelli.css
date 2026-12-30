@@ -181,7 +181,7 @@ html:has(.pannello[open]) { overflow:hidden }
   #cookie-banner div a { margin-left:2px; font-size:12px }
 }
 .pannello { border-radius:5px }
-.pannello h2 { font:400 clamp(30px,7vw,46px)/1.08 var(--font-serif); letter-spacing:-.03em; text-wrap:balance }
+.pannello h2 { font:400 clamp(37px,8.5vw,54px)/1.02 var(--font-serif); letter-spacing:-.012em; text-wrap:balance }
 .pannello h2 em { font-style:italic; font-weight:400 }
 .pannello h3 { font-family:var(--font-sans); font-size:19px; line-height:1.32; font-weight:550; letter-spacing:-.025em }
 .pannello p:not(.eyebrow,.hm-tag) { font-size:inherit; line-height:1.5 }

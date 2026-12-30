@@ -5,7 +5,7 @@ const assert = require('node:assert/strict');
 
 const out = path.join(__dirname, 'dist');
 const pages = ['index.html', 'caso-studio/index.html'];
-const assets = new Set(['robots.txt', 'sitemap.xml', 'llms.txt']);
+const assets = new Set(['robots.txt', 'sitemap.xml', 'llms.txt', 'fonts/instrument-serif-OFL.txt']);
 const policies = ['privacy', 'cookie-policy', 'note-legali'];
 // La cartella storica di Arnoga conserva i sorgenti del caso studio.
 const sourcePath = file => path.join(__dirname, file.replace(/^caso-studio\//, 'lavori/arnoga/'));
